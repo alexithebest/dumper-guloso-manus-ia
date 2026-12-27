@@ -1,0 +1,259 @@
+DumperFolderBases | 2026-12-27 02:19:02
+Raizes: PlayerGui(prof 18) | StarterGui(prof 14) | ReplicatedStorage(prof 12)
+Confirmadas ocultas: Bunny Basket, Gingerbread, Pot of Gold, Krampus,
+Turkey, Snow Globe, Easter, Taco (+ Valentines ja visto, Rose falso)
+
+=== RAIZ PlayerGui ===
+PASTA | Players.xg7xu.PlayerGui.CandyCaneMerchant.CandyCaneMerchant.Background.Gold | classe=Frame | filhos=1
+  FILHO UIStroke [UIStroke]
+IMAGEM | alvo=Rose | rbxassetid://71822246214306 | Players.xg7xu.PlayerGui.WishToken.WishToken.Picker.Options.RoseBase.Check
+IMAGEM | alvo=Rose | rbxassetid://84093439366573 | Players.xg7xu.PlayerGui.WishToken.WishToken.Picker.Options.RoseBase.Rays
+PASTA | Players.xg7xu.PlayerGui.SantaClausBase.SantaClausBase | classe=Frame | filhos=3
+  FILHO UIListLayout [UIListLayout]
+  FILHO Main [Frame]
+  FILHO UIAspectRatioConstraint [UIAspectRatioConstraint]
+IMAGEM | alvo=Santa Claus | rbxassetid://76660575181533 | Players.xg7xu.PlayerGui.SantaClausBase.SantaClausBase.Main.Main
+PASTA | Players.xg7xu.PlayerGui.HauntedBase.HauntedBase | classe=Frame | filhos=3
+  FILHO UIListLayout [UIListLayout]
+  FILHO Main [Frame]
+  FILHO UIAspectRatioConstraint [UIAspectRatioConstraint]
+IMAGEM | alvo=Haunted | rbxassetid://76660575181533 | Players.xg7xu.PlayerGui.HauntedBase.HauntedBase.Main.Main
+PASTA | Players.xg7xu.PlayerGui.EasterBase.EasterBase | classe=Frame | filhos=3
+  FILHO UIAspectRatioConstraint [UIAspectRatioConstraint]
+  FILHO Main [Frame]
+  FILHO UIListLayout [UIListLayout]
+PASTA | Players.xg7xu.PlayerGui.LuckyBase.LuckyBase | classe=Frame | filhos=3
+  FILHO UIAspectRatioConstraint [UIAspectRatioConstraint]
+  FILHO Main [Frame]
+  FILHO UIListLayout [UIListLayout]
+IMAGEM | alvo=Lucky | rbxassetid://76660575181533 | Players.xg7xu.PlayerGui.LuckyBase.LuckyBase.Main.Main
+PASTA | Players.xg7xu.PlayerGui.ValentinesBase.ValentinesBase | classe=Frame | filhos=3
+  FILHO UIAspectRatioConstraint [UIAspectRatioConstraint]
+  FILHO Main [Frame]
+  FILHO UIListLayout [UIListLayout]
+PASTA | Players.xg7xu.PlayerGui.ValentinesShop.ValentinesShop.Sections.Send.List.Rose Base | classe=Frame | filhos=11
+  FILHO UIStroke [UIStroke]
+  FILHO LuckyBlock [Frame]
+  FILHO Buy [ImageButton] | Image=rbxasset://textures/ui/GuiImagePlaceholder.png
+  FILHO GingerBread [ImageLabel] | Image=rbxassetid://110395949945587
+  FILHO GlowBase [ImageLabel] | Image=rbxassetid://115924996545823
+  FILHO Timer [TextLabel]
+  FILHO Limited Time [TextLabel]
+  FILHO Title [TextLabel]
+  FILHO Background [ImageLabel] | Image=rbxassetid://82192228015973
+  FILHO Icon [ImageLabel] | Image=rbxassetid://110143336930475
+  FILHO Star [ImageLabel] | Image=rbxassetid://82192228015973
+IMAGEM | alvo=Rose | rbxassetid://133572202209635 | Players.xg7xu.PlayerGui.ValentinesShop.ValentinesShop.Sections.Send.List.Rose Base.LuckyBlock.FestiveIcon
+IMAGEM | alvo=Rose | rbxassetid://115924996545823 | Players.xg7xu.PlayerGui.ValentinesShop.ValentinesShop.Sections.Send.List.Rose Base.LuckyBlock.Glow
+IMAGEM | alvo=Rose | rbxassetid://82192228015973 | Players.xg7xu.PlayerGui.ValentinesShop.ValentinesShop.Sections.Send.List.Rose Base.Background
+PASTA | Players.xg7xu.PlayerGui.TacoBase.TacoBase | classe=Frame | filhos=3
+  FILHO UIAspectRatioConstraint [UIAspectRatioConstraint]
+  FILHO Main [Frame]
+  FILHO UIListLayout [UIListLayout]
+PASTA | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.TurkeyBase | classe=Frame | filhos=14
+  FILHO Buy [ImageButton] | Image=rbxasset://textures/ui/GuiImagePlaceholder.png
+  FILHO Timer [TextLabel]
+  FILHO Limited Time [TextLabel]
+  FILHO Title [TextLabel]
+  FILHO Base [ImageLabel]
+  FILHO GlowBase [ImageLabel] | Image=rbxassetid://115924996545823
+  FILHO Pattern [ImageLabel] | Image=rbxassetid://74185174493466
+  FILHO UIGradient [UIGradient]
+  FILHO UIStroke [UIStroke]
+  FILHO ReaperIcon [ImageLabel] | Image=rbxassetid://138509359752211
+  FILHO ScytheIcon [ImageLabel] | Image=rbxassetid://98314381844608
+  FILHO CrossbonesIcon [ImageLabel] | Image=rbxassetid://120686905905061
+  FILHO Base [ImageLabel] | Image=rbxassetid://136451804214377
+  FILHO Stock [TextLabel]
+PASTA | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.SnowGlobeBase | classe=Frame | filhos=15
+  FILHO Timer [TextLabel]
+  FILHO Base [ImageLabel]
+  FILHO GlowBase [ImageLabel] | Image=rbxassetid://115924996545823
+  FILHO Pattern [ImageLabel] | Image=rbxassetid://79075555467389
+  FILHO UIGradient [UIGradient]
+  FILHO UIStroke [UIStroke]
+  FILHO ReaperIcon [ImageLabel] | Image=rbxassetid://111539348537205
+  FILHO ScytheIcon [ImageLabel] | Image=rbxassetid://125615094280199
+  FILHO CrossbonesIcon [ImageLabel] | Image=rbxassetid://111539348537205
+  FILHO Base [ImageLabel] | Image=rbxassetid://114347891969621
+  FILHO LuckyBlock [Frame]
+  FILHO Timer [TextLabel]
+  FILHO Limited Time [TextLabel]
+  FILHO Title [TextLabel]
+  FILHO Buy [ImageButton] | Image=rbxasset://textures/ui/GuiImagePlaceholder.png
+PASTA | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.KrampusBase | classe=Frame | filhos=13
+  FILHO GlowBase [ImageLabel] | Image=rbxassetid://115924996545823
+  FILHO Pattern [ImageLabel] | Image=rbxassetid://83518867008138
+  FILHO UIGradient [UIGradient]
+  FILHO UIStroke [UIStroke]
+  FILHO ChainedGiftIcon [ImageLabel] | Image=rbxassetid://77616327668115
+  FILHO BellIcon [ImageLabel] | Image=rbxassetid://77616327668115
+  FILHO KrampusIcon [ImageLabel] | Image=rbxassetid://77616327668115
+  FILHO Base [ImageLabel] | Image=rbxassetid://77938109934533
+  FILHO LuckyBlock [Frame]
+  FILHO Timer [TextLabel]
+  FILHO Limited Time [TextLabel]
+  FILHO Title [TextLabel]
+  FILHO Buy [ImageButton] | Image=rbxasset://textures/ui/GuiImagePlaceholder.png
+PASTA | Players.xg7xu.PlayerGui.Settings.Settings.Content.ScrollingFrame.TemplateBaseSkin | classe=Frame | filhos=2
+  FILHO Function [TextLabel]
+  FILHO Button [ImageButton] | Image=rbxasset://textures/ui/GuiImagePlaceholder.png
+=== RAIZ StarterGui ===
+=== RAIZ ReplicatedStorage ===
+PASTA | ReplicatedStorage.NorthPoleMapTemplate.Main.KrampusShop.Krampus | classe=Model | filhos=32
+  FILHO FakeRootPart [Part]
+  FILHO AnimationController [Humanoid]
+  FILHO Animations [Script]
+  FILHO RootPart [Part]
+  FILHO ChristmasWizard_19 [MeshPart]
+  FILHO ChristmasWizard_17 [MeshPart]
+  FILHO ChristmasWizard_01 [MeshPart]
+  FILHO ChristmasWizard_11 [MeshPart]
+  FILHO ChristmasWizard_22 [MeshPart]
+  FILHO ChristmasWizard_07 [MeshPart]
+  FILHO ChristmasWizard_14 [MeshPart]
+  FILHO ChristmasWizard_08 [MeshPart]
+  FILHO ChristmasWizard_25 [MeshPart]
+  FILHO ChristmasWizard_26 [MeshPart]
+  FILHO ChristmasWizard_21 [MeshPart]
+  FILHO ChristmasWizard_13 [MeshPart]
+  FILHO ChristmasWizard_12 [MeshPart]
+  FILHO ChristmasWizard_16 [MeshPart]
+  FILHO ChristmasWizard_04 [MeshPart]
+  FILHO ChristmasWizard_27 [MeshPart]
+  FILHO ChristmasWizard_02 [MeshPart]
+  FILHO ChristmasWizard_10 [MeshPart]
+  FILHO ChristmasWizard_15 [MeshPart]
+  FILHO ChristmasWizard_20 [MeshPart]
+  FILHO ChristmasWizard_Atlas [MeshPart]
+  FILHO ChristmasWizard_06 [MeshPart]
+  FILHO ChristmasWizard_24 [MeshPart]
+  FILHO ChristmasWizard_03 [MeshPart]
+  FILHO ChristmasWizard_18 [MeshPart]
+  FILHO ChristmasWizard_23 [MeshPart]
+  FILHO ChristmasWizard_09 [MeshPart]
+  FILHO ChristmasWizard_05 [MeshPart]
+MODULO | ReplicatedStorage.Shared.ConchTypes.BaseSkin
+MODULO | ReplicatedStorage.Shared.BaseSkins
+MODULO | ReplicatedStorage.Shared.Flags.BaseSkinsFlags
+PASTA | ReplicatedStorage.Vfx.FrostmasHammer.Wrap.Crystal | classe=Model | filhos=1
+  FILHO Trim [MeshPart]
+PASTA | ReplicatedStorage.Bases | classe=Folder | filhos=3
+  FILHO ThirdFloor [Model]
+  FILHO SecondFloor [Model]
+  FILHO FirstFloor [Model]
+PASTA | ReplicatedStorage.Models.TsunamiWaves.Candy | classe=Model | filhos=1
+  FILHO Main [MeshPart]
+PASTA | ReplicatedStorage.Models.TsunamiWaves.Cursed | classe=Model | filhos=2
+  FILHO Cube [MeshPart]
+  FILHO Main [MeshPart]
+PASTA | ReplicatedStorage.Models.TsunamiWaves.Diamond | classe=Model | filhos=1
+  FILHO Main [MeshPart]
+PASTA | ReplicatedStorage.Models.TsunamiWaves.Galaxy | classe=Model | filhos=1
+  FILHO Main [MeshPart]
+PASTA | ReplicatedStorage.Models.TsunamiWaves.Gold | classe=Model | filhos=1
+  FILHO Main [MeshPart]
+PASTA | ReplicatedStorage.Models.TsunamiWaves.Lava | classe=Model | filhos=1
+  FILHO Main [MeshPart]
+PASTA | ReplicatedStorage.Models.TsunamiWaves.Radioactive | classe=Model | filhos=1
+  FILHO Main [MeshPart]
+PASTA | ReplicatedStorage.Models.TsunamiWaves.YinYang | classe=Model | filhos=1
+  FILHO Main [MeshPart]
+PASTA | ReplicatedStorage.Models.TsunamiWaves.Strawberry | classe=Model | filhos=5
+  FILHO Cube.0124 [MeshPart]
+  FILHO Cube.0123 [MeshPart]
+  FILHO Cube.0122 [MeshPart]
+  FILHO Cube.0121 [MeshPart]
+  FILHO Main [MeshPart]
+PASTA | ReplicatedStorage.Models.TsunamiWaves.Divine | classe=Model | filhos=6
+  FILHO Torus.002 [MeshPart]
+  FILHO Torus.001 [MeshPart]
+  FILHO Main [MeshPart]
+  FILHO Cube.009 [MeshPart]
+  FILHO Cube.009 [MeshPart]
+  FILHO Cylinder [MeshPart]
+PASTA | ReplicatedStorage.Animations.Animals.Strawberry Elephant | classe=Folder | filhos=2
+  FILHO Walk [Animation]
+  FILHO Idle [Animation]
+PASTA | ReplicatedStorage.Animations.Animals.Meowl | classe=Folder | filhos=2
+  FILHO Walk [Animation]
+  FILHO Idle [Animation]
+PASTA | ReplicatedStorage.Animations.Animals.Headless Horseman | classe=Folder | filhos=2
+  FILHO Idle [Animation]
+  FILHO Walk [Animation]
+PASTA | ReplicatedStorage.Animations.Animals.Skibidi Toilet | classe=Folder | filhos=2
+  FILHO Idle [Animation]
+  FILHO Walk [Animation]
+PASTA | ReplicatedStorage.Animations.Animals.John Pork | classe=Folder | filhos=2
+  FILHO Idle [Animation]
+  FILHO Walk [Animation]
+PASTA | ReplicatedStorage.Animations.Animals.Krampus | classe=Folder | filhos=2
+  FILHO Idle [Animation]
+  FILHO Walk [Animation]
+PASTA | ReplicatedStorage.Animations.BaseSkins | classe=Folder | filhos=6
+  FILHO HackerRoof [Animation]
+  FILHO TurkeyRoof [Animation]
+  FILHO SnowGlobeRoof [Animation]
+  FILHO KrampusBells2ndFloor [Animation]
+  FILHO KrampusBells3rdFloor [Animation]
+  FILHO KrampusRoof [Animation]
+MODULO | ReplicatedStorage.Datas.Bases
+MODULO | ReplicatedStorage.Datas.Index.Index.Candy
+MODULO | ReplicatedStorage.Datas.Index.Index.Lava
+MODULO | ReplicatedStorage.Datas.Index.Index.Galaxy
+MODULO | ReplicatedStorage.Datas.Index.Index.Halloween
+MODULO | ReplicatedStorage.Datas.Index.Index.Aquatic
+MODULO | ReplicatedStorage.Datas.Index.Index.YinYang
+MODULO | ReplicatedStorage.Datas.Index.Index.Christmas
+MODULO | ReplicatedStorage.Datas.Index.Index.Radioactive
+MODULO | ReplicatedStorage.Datas.Index.Index.Taco
+MODULO | ReplicatedStorage.Datas.Index.Index.Valentines
+MODULO | ReplicatedStorage.Datas.Index.Index.Cursed
+MODULO | ReplicatedStorage.Datas.Index.Index.Lucky
+MODULO | ReplicatedStorage.Datas.Index.Index.Easter
+MODULO | ReplicatedStorage.Datas.Index.Index.Divine
+MODULO | ReplicatedStorage.Datas.Index.Index.Summer
+MODULO | ReplicatedStorage.Datas.Index.Index.Cyber
+MODULO | ReplicatedStorage.Datas.Index.Index.Phantom
+MODULO | ReplicatedStorage.Datas.Index.Index.Honey Bee
+MODULO | ReplicatedStorage.Datas.Index.Index.Crystal
+MODULO | ReplicatedStorage.Datas.Index.Index.Haunted
+MODULO | ReplicatedStorage.Datas.Index.Index.Eclipse
+MODULO | ReplicatedStorage.Datas.Index.Index.Santa Claus
+PASTA | ReplicatedStorage.Controllers.EventController.Events.Raining Tacos.Cannon.Top.Front.Taco | classe=Model | filhos=1
+  FILHO Meshes/taco [MeshPart]
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Candy
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Taco Base
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Rainbow
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Strawberry
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Galaxy
+MODULO | ReplicatedStorage.Controllers.EventController.Events.YinYang
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Meowl
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Radioactive
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Cyber
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Phantom
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Skibidi
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Cursed
+PASTA | ReplicatedStorage.Controllers.EventController.Events.Ay Mi Gatito.GatitoMap.Nature.Rainbows.Rainbow | classe=Model | filhos=2
+  FILHO Weld [MeshPart]
+  FILHO Neon [MeshPart]
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Valentines
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Divine
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Summer
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Lucky Base
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Easter
+MODULO | ReplicatedStorage.Controllers.EventController.Events.John Pork
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Crystal
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Hacker
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Eclipse
+PASTA | ReplicatedStorage.Controllers.EventController.Events.Digging.DigVFX.Candy | classe=Model | filhos=2
+  FILHO CandyCorn [Part]
+  FILHO Root [Part]
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Haunted Base
+MODULO | ReplicatedStorage.Controllers.EventController.Events.Santa Claus Base
+MODULO | ReplicatedStorage.Packages.Gradients.Effects.Rainbow
+MODULO | ReplicatedStorage.Packages.Gradients.Effects.Phantom
+MODULO | ReplicatedStorage.Packages.Gradients.Effects.Crystal
+MODULO | ReplicatedStorage.Packages.Gradients.Effects.Eclipse
+MODULO | ReplicatedStorage.Packages.Gradients.Effects.Hacker
+MODULO | ReplicatedStorage.Packages.TopbarPlus.Features.Themes.Default
