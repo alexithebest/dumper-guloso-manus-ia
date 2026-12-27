@@ -1,0 +1,1224 @@
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- You is not a valid member of Frame "OpenedTemplate"
+    Stack Begin
+    Script '', Line 3554 - function _kvTradeHistAbrirDetalhe
+    Script '', Line 3663
+    Stack End
+01:58:56 -- You is not a valid member of Frame "OpenedTemplate"
+    Stack Begin
+    Script '', Line 3554 - function _kvTradeHistAbrirDetalhe
+    Script '', Line 3663
+    Stack End
+01:58:56 -- [AutoShow] fake fechou: HUD deslizou de volta
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- :8037: attempt to index nil with 'Headless'
+    Stack Begin
+    Script '', Line 8037 - function applySkin
+    Script '', Line 8599
+    Script '', Line 7275 - function loadSkinModels
+    Script '', Line 8597
+    Stack End
+01:58:56 -- [VANTA] Script descarregado com sucesso.
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- :7947: attempt to call a nil value
+    Stack Begin
+    Script '', Line 7947 - function applySkin
+    Script '', Line 8529
+    Script '', Line 7286 - function loadSkinModels
+    Script '', Line 8527
+    Stack End
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- :7940: attempt to call a nil value
+    Stack Begin
+    Script '', Line 7940 - function applySkin
+    Script '', Line 8681
+    Script '', Line 7312 - function loadSkinModels
+    Script '', Line 8679
+    Stack End
+01:58:56 -- :7940: attempt to call a nil value
+    Stack Begin
+    Script '', Line 7940 - function applySkin
+    Script '', Line 8522
+    Script '', Line 7312 - function loadSkinModels
+    Script '', Line 8520
+    Stack End
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- :7940: attempt to call a nil value
+    Stack Begin
+    Script '', Line 7940 - function applySkin
+    Script '', Line 8681
+    Script '', Line 7312 - function loadSkinModels
+    Script '', Line 8679
+    Stack End
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- :8012: attempt to call a nil value
+    Stack Begin
+    Script '', Line 8012 - function applySkin
+    Script '', Line 8753
+    Script '', Line 7384 - function loadSkinModels
+    Script '', Line 8751
+    Stack End
+01:58:56 -- :8012: attempt to call a nil value
+    Stack Begin
+    Script '', Line 8012 - function applySkin
+    Script '', Line 8594
+    Script '', Line 7384 - function loadSkinModels
+    Script '', Line 8592
+    Stack End
+01:58:56 -- :8012: attempt to call a nil value
+    Stack Begin
+    Script '', Line 8012 - function applySkin
+    Script '', Line 8594
+    Script '', Line 7384 - function loadSkinModels
+    Script '', Line 8592
+    Stack End
+01:58:56 -- :8012: attempt to call a nil value
+    Stack Begin
+    Script '', Line 8012 - function applySkin
+    Script '', Line 8594
+    Script '', Line 7384 - function loadSkinModels
+    Script '', Line 8592
+    Stack End
+01:58:56 -- [DumperBases]	inicio - verificando arquivo local...
+01:58:56 -- [DumperBases]	carregando modelos...
+01:58:56 -- [DumperBases]	pasta encontrada: Skins (classe Folder)
+01:58:56 -- [DumperBases]	SKINS ATUAIS (20):
+01:58:56 -- [DumperBases]	  - Christmas [Folder]
+01:58:56 -- [DumperBases]	  - Cursed [Folder]
+01:58:56 -- [DumperBases]	  - Galaxy [Folder]
+01:58:56 -- [DumperBases]	  - Gingerbread [Folder]
+01:58:56 -- [DumperBases]	  - Meowl [Folder]
+01:58:56 -- [DumperBases]	  - Radioactive [Folder]
+01:58:56 -- [DumperBases]	  - Rainbow [Folder]
+01:58:56 -- [DumperBases]	  - Rose [Folder]
+01:58:56 -- [DumperBases]	  - Skibidi [Folder]
+01:58:56 -- [DumperBases]	  - Strawberry [Folder]
+01:58:56 -- [DumperBases]	  - Taco [Folder]
+01:58:56 -- [DumperBases]	  - Valentines [Folder]
+01:58:56 -- [DumperBases]	  - Leperchaun [Folder]
+01:58:56 -- [DumperBases]	  - Lucky [Folder]
+01:58:56 -- [DumperBases]	  - Headless [Folder]
+01:58:56 -- [DumperBases]	  - Bunny Basket [Folder]
+01:58:56 -- [DumperBases]	  - Divine [Folder]
+01:58:56 -- [DumperBases]	  - John Pork [Folder]
+01:58:56 -- [DumperBases]	  - Cyber [Folder]
+01:58:56 -- [DumperBases]	  - Radioactive [Folder]
+01:58:56 -- [DumperBases]	copie essa lista e me mande, por favor.
+01:58:56 -- [DumperBases]	CONFERENCIA (tem / falta):
+01:58:56 -- [DumperBases]	  FALTA Default
+01:58:56 -- [DumperBases]	  FALTA Gold
+01:58:56 -- [DumperBases]	  FALTA Diamond
+01:58:56 -- [DumperBases]	  TEM   Rainbow  ->  no arquivo: Rainbow
+01:58:56 -- [DumperBases]	  FALTA Candy
+01:58:56 -- [DumperBases]	  FALTA Lava
+01:58:56 -- [DumperBases]	  TEM   Galaxy  ->  no arquivo: Galaxy
+01:58:56 -- [DumperBases]	  FALTA Yin Yang
+01:58:56 -- [DumperBases]	  TEM   Radioactive  ->  no arquivo: Radioactive
+01:58:56 -- [DumperBases]	  TEM   Cursed  ->  no arquivo: Cursed
+01:58:56 -- [DumperBases]	  TEM   Divine  ->  no arquivo: Divine
+01:58:56 -- [DumperBases]	  TEM   Cyber  ->  no arquivo: Cyber
+01:58:56 -- [DumperBases]	  FALTA Phantom
+01:58:56 -- [DumperBases]	  FALTA Crystal
+01:58:56 -- [DumperBases]	  FALTA Halloween
+01:58:56 -- [DumperBases]	  FALTA Aquatic
+01:58:56 -- [DumperBases]	  TEM   Christmas  ->  no arquivo: Christmas
+01:58:56 -- [DumperBases]	  TEM   Taco  ->  no arquivo: Taco
+01:58:56 -- [DumperBases]	  TEM   Valentines  ->  no arquivo: Valentines
+01:58:56 -- [DumperBases]	  TEM   Lucky  ->  no arquivo: Lucky
+01:58:56 -- [DumperBases]	  FALTA Easter
+01:58:56 -- [DumperBases]	  TEM   Gingerbread  ->  no arquivo: Gingerbread
+01:58:56 -- [DumperBases]	  TEM   Rose  ->  no arquivo: Rose
+01:58:56 -- [DumperBases]	  FALTA Summer
+01:58:56 -- [DumperBases]	  TEM   Strawberry  ->  no arquivo: Strawberry
+01:58:56 -- [DumperBases]	  TEM   Meowl  ->  no arquivo: Meowl
+01:58:56 -- [DumperBases]	  TEM   Skibidi  ->  no arquivo: Skibidi
+01:58:56 -- [DumperBases]	  TEM   Headless  ->  no arquivo: Headless
+01:58:56 -- [DumperBases]	  TEM   John Pork  ->  no arquivo: John Pork
+01:58:56 -- [DumperBases]	  FALTA Spider Elephant
+01:58:56 -- [DumperBases]	  TEM   Bunny Basket  ->  no arquivo: Bunny Basket
+01:58:56 -- [DumperBases]	FALTANDO (13): Default, Gold, Diamond, Candy, Lava, Yin Yang, Phantom, Crystal, Halloween, Aquatic, Easter, Summer, Spider Elephant
+01:58:56 -- [DumperBases]	essas precisam do modelo 3D colocado na pasta Skins antes do upload.
+01:58:56 -- [DumperBases]	saveinstance nao disponivel neste executor - arquivo original ja esta em: NewBases.rbxmx
+01:58:56 -- [DumperBases]	use ESSE arquivo direto no upload do catbox.
+01:58:56 -- [DumperBases]	PRONTO. Me manda: (1) a lista de skins acima, (2) o link novo do catbox depois do upload.
+01:58:56 -- [DumperBases]	inicio - verificando arquivo local...
+01:58:56 -- [DumperBases]	carregando modelos...
+01:58:56 -- [DumperBases]	pasta encontrada: Skins (classe Folder)
+01:58:56 -- [DumperBases]	SKINS ATUAIS (20):
+01:58:56 -- [DumperBases]	  - Christmas [Folder]
+01:58:56 -- [DumperBases]	  - Cursed [Folder]
+01:58:56 -- [DumperBases]	  - Galaxy [Folder]
+01:58:56 -- [DumperBases]	  - Gingerbread [Folder]
+01:58:56 -- [DumperBases]	  - Meowl [Folder]
+01:58:56 -- [DumperBases]	  - Radioactive [Folder]
+01:58:56 -- [DumperBases]	  - Rainbow [Folder]
+01:58:56 -- [DumperBases]	  - Rose [Folder]
+01:58:56 -- [DumperBases]	  - Skibidi [Folder]
+01:58:56 -- [DumperBases]	  - Strawberry [Folder]
+01:58:56 -- [DumperBases]	  - Taco [Folder]
+01:58:56 -- [DumperBases]	  - Valentines [Folder]
+01:58:56 -- [DumperBases]	  - Leperchaun [Folder]
+01:58:56 -- [DumperBases]	  - Lucky [Folder]
+01:58:56 -- [DumperBases]	  - Headless [Folder]
+01:58:56 -- [DumperBases]	  - Bunny Basket [Folder]
+01:58:56 -- [DumperBases]	  - Divine [Folder]
+01:58:56 -- [DumperBases]	  - John Pork [Folder]
+01:58:56 -- [DumperBases]	  - Cyber [Folder]
+01:58:56 -- [DumperBases]	  - Radioactive [Folder]
+01:58:56 -- [DumperBases]	copie essa lista e me mande, por favor.
+01:58:56 -- [DumperBases]	CONFERENCIA (tem / falta):
+01:58:56 -- [DumperBases]	  FALTA Default
+01:58:56 -- [DumperBases]	  FALTA Gold
+01:58:56 -- [DumperBases]	  FALTA Diamond
+01:58:56 -- [DumperBases]	  TEM   Rainbow  ->  no arquivo: Rainbow
+01:58:56 -- [DumperBases]	  FALTA Candy
+01:58:56 -- [DumperBases]	  FALTA Lava
+01:58:56 -- [DumperBases]	  TEM   Galaxy  ->  no arquivo: Galaxy
+01:58:56 -- [DumperBases]	  FALTA Yin Yang
+01:58:56 -- [DumperBases]	  TEM   Radioactive  ->  no arquivo: Radioactive
+01:58:56 -- [DumperBases]	  TEM   Cursed  ->  no arquivo: Cursed
+01:58:56 -- [DumperBases]	  TEM   Divine  ->  no arquivo: Divine
+01:58:56 -- [DumperBases]	  TEM   Cyber  ->  no arquivo: Cyber
+01:58:56 -- [DumperBases]	  FALTA Phantom
+01:58:56 -- [DumperBases]	  FALTA Crystal
+01:58:56 -- [DumperBases]	  FALTA Halloween
+01:58:56 -- [DumperBases]	  FALTA Aquatic
+01:58:56 -- [DumperBases]	  TEM   Christmas  ->  no arquivo: Christmas
+01:58:56 -- [DumperBases]	  TEM   Taco  ->  no arquivo: Taco
+01:58:56 -- [DumperBases]	  TEM   Valentines  ->  no arquivo: Valentines
+01:58:56 -- [DumperBases]	  TEM   Lucky  ->  no arquivo: Lucky
+01:58:56 -- [DumperBases]	  FALTA Easter
+01:58:56 -- [DumperBases]	  TEM   Gingerbread  ->  no arquivo: Gingerbread
+01:58:56 -- [DumperBases]	  TEM   Rose  ->  no arquivo: Rose
+01:58:56 -- [DumperBases]	  FALTA Summer
+01:58:56 -- [DumperBases]	  TEM   Strawberry  ->  no arquivo: Strawberry
+01:58:56 -- [DumperBases]	  TEM   Meowl  ->  no arquivo: Meowl
+01:58:56 -- [DumperBases]	  TEM   Skibidi  ->  no arquivo: Skibidi
+01:58:56 -- [DumperBases]	  TEM   Headless  ->  no arquivo: Headless
+01:58:56 -- [DumperBases]	  TEM   John Pork  ->  no arquivo: John Pork
+01:58:56 -- [DumperBases]	  FALTA Spider Elephant
+01:58:56 -- [DumperBases]	  TEM   Bunny Basket  ->  no arquivo: Bunny Basket
+01:58:56 -- [DumperBases]	FALTANDO (13): Default, Gold, Diamond, Candy, Lava, Yin Yang, Phantom, Crystal, Halloween, Aquatic, Easter, Summer, Spider Elephant
+01:58:56 -- [DumperBases]	essas precisam do modelo 3D colocado na pasta Skins antes do upload.
+01:58:56 -- [DumperBases]	  NAO ACHEI NO JOGO: Default (provavelmente so existe no servidor)
+01:58:56 -- [DumperBases]	  NAO ACHEI NO JOGO: Gold (provavelmente so existe no servidor)
+01:58:56 -- [DumperBases]	  NAO ACHEI NO JOGO: Diamond (provavelmente so existe no servidor)
+01:58:56 -- [DumperBases]	  NAO ACHEI NO JOGO: Candy (provavelmente so existe no servidor)
+01:58:56 -- [DumperBases]	  NAO ACHEI NO JOGO: Lava (provavelmente so existe no servidor)
+01:58:56 -- [DumperBases]	  NAO ACHEI NO JOGO: Yin Yang (provavelmente so existe no servidor)
+01:58:56 -- [DumperBases]	  NAO ACHEI NO JOGO: Phantom (provavelmente so existe no servidor)
+01:58:56 -- [DumperBases]	  NAO ACHEI NO JOGO: Crystal (provavelmente so existe no servidor)
+01:58:56 -- [DumperBases]	  NAO ACHEI NO JOGO: Halloween (provavelmente so existe no servidor)
+01:58:56 -- [DumperBases]	  NAO ACHEI NO JOGO: Aquatic (provavelmente so existe no servidor)
+01:58:56 -- [DumperBases]	  NAO ACHEI NO JOGO: Easter (provavelmente so existe no servidor)
+01:58:56 -- [DumperBases]	  NAO ACHEI NO JOGO: Summer (provavelmente so existe no servidor)
+01:58:56 -- [DumperBases]	  NAO ACHEI NO JOGO: Spider Elephant (provavelmente so existe no servidor)
+01:58:56 -- [DumperBases]	nenhuma faltante foi encontrada nos assets replicados do jogo.
+01:58:56 -- [DumperBases]	saveinstance nao disponivel neste executor - arquivo original ja esta em: NewBases.rbxmx
+01:58:56 -- [DumperBases]	use ESSE arquivo direto no upload do catbox.
+01:58:56 -- [DumperBases]	PRONTO. Me manda: (1) a lista de skins acima, (2) o link novo do catbox depois do upload.
+01:58:56 -- [DumperBases]	inicio - verificando arquivo local...
+01:58:56 -- [DumperBases]	carregando modelos...
+01:58:56 -- [DumperBases]	arquivo carregado; buscando faltantes sem despejar no output...
+01:58:56 -- [DumperBases] busca concluida: encontradas 8/13 (Gold, Diamond, Candy, Lava, Yin Yang, Crystal, Aquatic, Easter)
+01:58:56 -- [DumperBases] detalhes salvos em: bases_busca_relatorio.txt
+01:58:56 -- [DumperBases]	saveinstance nao disponivel neste executor - arquivo original ja esta em: NewBases.rbxmx
+01:58:56 -- [DumperBases]	use ESSE arquivo direto no upload do catbox.
+01:58:56 -- [DumperBases]	PRONTO. Me manda o resumo acima + o link novo do catbox depois do upload do NewBases.rbxmx.
+01:58:56 -- [DumperBases]	inicio - verificando arquivo local...
+01:58:56 -- [DumperBases]	carregando modelos...
+01:58:56 -- [DumperBases]	arquivo carregado; buscando faltantes sem despejar no output...
+01:58:56 -- [DumperBases] encontradas 7/10 (Gold, Diamond, Candy, Yin Yang, Crystal, Aquatic, Easter) | duvidas: 7 (Gold, Diamond, Candy, Yin Yang, Crystal, Aquatic, Easter)
+01:58:56 -- [DumperBases] detalhes salvos em: bases_busca_relatorio.txt
+01:58:56 -- [DumperBases]	saveinstance nao disponivel neste executor - arquivo original ja esta em: NewBases.rbxmx
+01:58:56 -- [DumperBases]	use ESSE arquivo direto no upload do catbox.
+01:58:56 -- [DumperBases]	PRONTO. Me manda o resumo acima + o link novo do catbox depois do upload do NewBases.rbxmx.
+01:58:56 -- [DumperBases]	inicio - verificando arquivo local...
+01:58:56 -- [DumperBases]	carregando modelos...
+01:58:56 -- [DumperBases] encontradas 3/13 (Lava, Phantom, Summer)
+01:58:56 -- [DumperBases] duvidas: 7 (Gold, Diamond, Candy, Yin Yang, Crystal, Aquatic, Easter) | nao achei: 3 (Default, Halloween, Spider Elephant)
+01:58:56 -- [DumperBases] detalhes salvos em: bases_busca_relatorio.txt
+01:58:56 -- [DumperBases]	NAO salvou arquivo novo - me manda o resumo acima + bases_busca_relatorio.txt que eu vejo outro caminho.
+01:58:56 -- [DumperBases]	PRONTO.
+01:58:56 -- [DumperBases]	inicio - verificando arquivo local...
+01:58:56 -- [DumperBases]	carregando modelos...
+01:58:56 -- [DumperBases] encontradas 3/13 (Lava, Phantom, Summer)
+01:58:56 -- [DumperBases] duvidas: 7 (Gold, Diamond, Candy, Yin Yang, Crystal, Aquatic, Easter) | nao achei: 3 (Default, Halloween, Spider Elephant)
+01:58:56 -- [DumperBases] detalhes salvos em: bases_busca_relatorio.txt
+01:58:56 -- [DumperBases]	saveinstance:	tipo=function | src=[C] | funcoes=getgenv,gethui,getnilinstances,saveinstance,writefile,readfile,isfile,getcustomasset,queue_on_teleport
+01:58:56 -- [DumperBases]	saveinstance nao exportou - tentando exportador XML manual...
+01:58:56 -- [DumperBases]	copia salva em: NewBases_novo.rbxmx (6513261 bytes, XML manual)
+01:58:56 -- [DumperBases]	sobe o NewBases_novo.rbxmx no catbox e me manda o link novo.
+01:58:56 -- [DumperBases]	PRONTO.
+01:58:56 -- [TesteNovo]	carregando NewBases_novo.rbxmx...
+01:58:56 -- [TesteNovo]	skins no arquivo novo: 23
+01:58:56 -- [TesteNovo]	Christmas(2217p), Cursed(971p), Galaxy(958p), Gingerbread(2316p), Meowl(1084p), Radioactive(1002p), Rainbow(958p), Rose(1382p), Skibidi(1002p), Strawberry(1066p), Taco(1399p), Valentines(1460p), Leperchaun(1140p), Lucky(1129p), Headless(2025p), Bunny Basket(1282p), Divine(985p), John Pork(687p), Cyber(635p), Radioactive(0p), Lava(112p), Phantom(96p), Summer(91p)
+01:58:56 -- [TesteNovo] sem personagem - entra no jogo e roda de novo.
+01:58:56 -- [TesteNovo]	carregando NewBases_novo.rbxmx...
+01:58:56 -- [TesteNovo]	skins no arquivo novo: 23
+01:58:56 -- [TesteNovo]	Christmas(2217p), Cursed(971p), Galaxy(958p), Gingerbread(2316p), Meowl(1084p), Radioactive(1002p), Rainbow(958p), Rose(1382p), Skibidi(1002p), Strawberry(1066p), Taco(1399p), Valentines(1460p), Leperchaun(1140p), Lucky(1129p), Headless(2025p), Bunny Basket(1282p), Divine(985p), John Pork(687p), Cyber(635p), Radioactive(0p), Lava(112p), Phantom(96p), Summer(91p)
+01:58:56 -- [TesteNovo] sem personagem apos 30s - entra no jogo e roda de novo.
+01:58:56 -- [TesteNovo]	carregando NewBases_novo.rbxmx...
+01:58:56 -- [TesteNovo]	skins no arquivo novo: 23
+01:58:56 -- [TesteNovo]	Christmas(2217p), Cursed(971p), Galaxy(958p), Gingerbread(2316p), Meowl(1084p), Radioactive(1002p), Rainbow(958p), Rose(1382p), Skibidi(1002p), Strawberry(1066p), Taco(1399p), Valentines(1460p), Leperchaun(1140p), Lucky(1129p), Headless(2025p), Bunny Basket(1282p), Divine(985p), John Pork(687p), Cyber(635p), Radioactive(0p), Lava(112p), Phantom(96p), Summer(91p)
+01:58:56 -- [TesteNovo]	esperando personagem nascer... (0s) - entra no jogo e spawna
+01:58:56 -- [TesteNovo]	esperando personagem nascer... (10s) - entra no jogo e spawna
+01:58:56 -- [TesteNovo]	esperando personagem nascer... (20s) - entra no jogo e spawna
+01:58:56 -- [TesteNovo]	esperando personagem nascer... (30s) - entra no jogo e spawna
+01:58:56 -- [TesteNovo]	esperando personagem nascer... (40s) - entra no jogo e spawna
+01:58:56 -- [TesteNovo]	carregando NewBases_novo.rbxmx...
+01:58:56 -- [TesteNovo]	skins no arquivo novo: 23
+01:58:56 -- [TesteNovo]	Christmas(2217p), Cursed(971p), Galaxy(958p), Gingerbread(2316p), Meowl(1084p), Radioactive(1002p), Rainbow(958p), Rose(1382p), Skibidi(1002p), Strawberry(1066p), Taco(1399p), Valentines(1460p), Leperchaun(1140p), Lucky(1129p), Headless(2025p), Bunny Basket(1282p), Divine(985p), John Pork(687p), Cyber(635p), Radioactive(0p), Lava(112p), Phantom(96p), Summer(91p)
+01:58:56 -- [TesteNovo]	sem personagem - bases na frente da camera (40 studs)
+01:58:56 -- [TesteNovo]	ERRO AO MOSTRAR: Lava
+01:58:56 -- [TesteNovo]	ERRO AO MOSTRAR: Phantom
+01:58:56 -- [TesteNovo]	ERRO AO MOSTRAR: Summer
+01:58:56 -- [TesteNovo]	ERRO AO MOSTRAR: Skibidi
+01:58:56 -- [TesteNovo]	confere no jogo: Lava/Phantom/Summer montadas certinhas? (elas tem ~100p; Skibidi tem 1002p - compara o tamanho)
+01:58:56 -- [TesteNovo]	apaga as Teste_* no explorer quando terminar. Me manda o resultado.
+01:58:56 -- [TesteNovo]	esperando personagem nascer... (50s) - entra no jogo e spawna
+01:58:56 -- [TesteNovo]	carregando NewBases_novo.rbxmx...
+01:58:56 -- [TesteNovo]	skins no arquivo novo: 23
+01:58:56 -- [TesteNovo]	Christmas(2217p), Cursed(971p), Galaxy(958p), Gingerbread(2316p), Meowl(1084p), Radioactive(1002p), Rainbow(958p), Rose(1382p), Skibidi(1002p), Strawberry(1066p), Taco(1399p), Valentines(1460p), Leperchaun(1140p), Lucky(1129p), Headless(2025p), Bunny Basket(1282p), Divine(985p), John Pork(687p), Cyber(635p), Radioactive(0p), Lava(112p), Phantom(96p), Summer(91p)
+01:58:56 -- [TesteNovo]	personagem encontrado - bases acima dele
+01:58:56 -- [TesteNovo]	MOSTRANDO: Lava
+01:58:56 -- [TesteNovo]	MOSTRANDO: Phantom
+01:58:56 -- [TesteNovo]	MOSTRANDO: Summer
+01:58:56 -- [TesteNovo]	MOSTRANDO: Skibidi
+01:58:56 -- [TesteNovo]	confere no jogo: Lava/Phantom/Summer montadas certinhas? (elas tem ~100p; Skibidi tem 1002p - compara o tamanho)
+01:58:56 -- [TesteNovo]	apaga as Teste_* no explorer quando terminar. Me manda o resultado.
+01:58:56 -- [GuiBases]	23 bases na GUI
+01:58:56 -- [GuiBases]	GUI criada - arrasta pelo topo, EQUIPAR aplica no plot, REMOVER volta ao normal
+01:58:56 -- [GuiBases]	base equipada: Bunny Basket
+01:58:56 -- [GuiBases]	base equipada: Christmas
+01:58:56 -- [GuiBases]	base equipada: Cursed
+01:58:56 -- [GuiBases]	base equipada: Cyber
+01:58:56 -- [GuiBases]	base equipada: Divine
+01:58:56 -- [GuiBases]	base equipada: Galaxy
+01:58:56 -- [GuiBases]	base equipada: Gingerbread
+01:58:56 -- [GuiBases]	skin removida - plot normal de volta
+01:58:56 -- :391: attempt to index nil with 'Text'
+    Stack Begin
+    Script '', Line 391
+    Stack End
+01:58:56 -- [GuiBases]	23 bases na GUI
+01:58:56 -- [GuiBases]	GUI criada - arrasta pelo topo, EQUIPAR aplica no plot, REMOVER volta ao normal
+01:58:56 -- [GuiBases]	base equipada: Bunny Basket
+01:58:56 -- [GuiBases]	base equipada: Bunny Basket
+01:58:56 -- [GuiBases]	base equipada: Christmas
+01:58:56 -- [GuiBases]	base equipada: Cursed
+01:58:56 -- [GuiBases]	base equipada: Cyber
+01:58:56 -- [GuiBases]	base equipada: Divine
+01:58:56 -- [GuiBases]	base equipada: Galaxy
+01:58:56 -- [GuiBases]	base equipada: Gingerbread
+01:58:56 -- [DumperBases]	inicio - verificando arquivo local...
+01:58:56 -- [DumperBases]	carregando modelos...
+01:58:56 -- [DumperBases] encontradas 3/13 (Lava, Phantom, Summer)
+01:58:56 -- [DumperBases] duvidas: 7 (Gold, Diamond, Candy, Yin Yang, Crystal, Aquatic, Easter) | nao achei: 3 (Default, Halloween, Spider Elephant)
+01:58:56 -- [DumperBases] detalhes salvos em: bases_busca_relatorio.txt
+01:58:56 -- [DumperBases]	saveinstance:	tipo=function | src=[C] | funcoes=getgenv,gethui,getnilinstances,saveinstance,writefile,readfile,isfile,getcustomasset,queue_on_teleport
+01:58:56 -- [DumperBases]	copia salva em: NewBases_novo.rbxmx (via NewBases_novo.rbxmx do saveinstance)
+01:58:56 -- [DumperBases]	sobe o NewBases_novo.rbxmx no catbox e me manda o link novo.
+01:58:56 -- [DumperBases]	PRONTO.
+01:58:56 -- [DumperBases]	inicio - verificando arquivo local...
+01:58:56 -- [DumperBases]	carregando modelos...
+01:58:56 -- [DumperBases] encontradas 3/13 (Lava, Phantom, Summer)
+01:58:56 -- [DumperBases] duvidas: 7 (Gold, Diamond, Candy, Yin Yang, Crystal, Aquatic, Easter) | nao achei: 3 (Default, Halloween, Spider Elephant)
+01:58:56 -- [DumperBases] detalhes salvos em: bases_busca_relatorio.txt
+01:58:56 -- [DumperBases]	saveinstance:	tipo=function | src=[C] | funcoes=getgenv,gethui,getnilinstances,saveinstance,writefile,readfile,isfile,getcustomasset,queue_on_teleport
+01:58:56 -- [DumperBases]	saveinstance nao exportou - tentando exportador XML manual...
+01:58:56 -- [DumperBases]	copia salva em: BaseSkins_novo.rbxmx (35323112 bytes, XML manual)
+01:58:56 -- [DumperBases]	sobe o BaseSkins_novo.rbxmx no catbox e me manda o link novo.
+01:58:56 -- [DumperBases]	PRONTO.
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- :8079: attempt to call a nil value
+    Stack Begin
+    Script '', Line 8079 - function applySkin
+    Script '', Line 8329
+    Script '', Line 7452 - function loadSkinModels
+    Script '', Line 8328
+    Stack End
+01:58:56 -- :8079: attempt to call a nil value
+    Stack Begin
+    Script '', Line 8079 - function applySkin
+    Script '', Line 8329
+    Script '', Line 7452 - function loadSkinModels
+    Script '', Line 8328
+    Stack End
+01:58:56 -- :8079: attempt to call a nil value
+    Stack Begin
+    Script '', Line 8079 - function applySkin
+    Script '', Line 8329
+    Script '', Line 7452 - function loadSkinModels
+    Script '', Line 8328
+    Stack End
+01:58:56 -- :8079: attempt to call a nil value
+    Stack Begin
+    Script '', Line 8079 - function applySkin
+    Script '', Line 8329
+    Script '', Line 7452 - function loadSkinModels
+    Script '', Line 8328
+    Stack End
+01:58:56 -- :8079: attempt to call a nil value
+    Stack Begin
+    Script '', Line 8079 - function applySkin
+    Script '', Line 8329
+    Script '', Line 7452 - function loadSkinModels
+    Script '', Line 8328
+    Stack End
+01:58:56 -- :8079: attempt to call a nil value
+    Stack Begin
+    Script '', Line 8079 - function applySkin
+    Script '', Line 8329
+    Script '', Line 7452 - function loadSkinModels
+    Script '', Line 8328
+    Stack End
+01:58:56 -- :8079: attempt to call a nil value
+    Stack Begin
+    Script '', Line 8079 - function applySkin
+    Script '', Line 8329
+    Script '', Line 7452 - function loadSkinModels
+    Script '', Line 8328
+    Stack End
+01:58:56 -- [VANTA] Script descarregado com sucesso.
+01:58:56 -- [DumperBases]	inicio - verificando arquivo local...
+01:58:56 -- [DumperBases]	carregando modelos...
+01:58:56 -- [DumperBases] encontradas 0/10 ()
+01:58:56 -- [DumperBases] duvidas: 7 (Gold, Diamond, Candy, Yin Yang, Crystal, Aquatic, Easter) | nao achei: 3 (Default, Halloween, Spider Elephant)
+01:58:56 -- [DumperBases] detalhes salvos em: bases_busca_relatorio.txt
+01:58:56 -- [DumperBases]	saveinstance:	tipo=function | src=[C] | funcoes=getgenv,gethui,getnilinstances,saveinstance,writefile,readfile,isfile,getcustomasset,queue_on_teleport
+01:58:56 -- [DumperBases]	copia salva em: BaseSkins_novo.rbxmx (via BaseSkins_novo.rbxmx do saveinstance)
+01:58:56 -- [DumperBases]	sobe o BaseSkins_novo.rbxmx no catbox e me manda o link novo.
+01:58:56 -- [DumperBases]	PRONTO.
+01:58:56 -- [DumperBases]	inicio - verificando arquivo local...
+01:58:56 -- [DumperBases]	carregando modelos...
+01:58:56 -- [DumperBases] encontradas 0/10 ()
+01:58:56 -- [DumperBases] duvidas: 7 (Gold, Diamond, Candy, Yin Yang, Crystal, Aquatic, Easter) | nao achei: 3 (Default, Halloween, Spider Elephant)
+01:58:56 -- [DumperBases] detalhes salvos em: bases_busca_relatorio.txt
+01:58:56 -- [DumperBases]	saveinstance:	tipo=function | src=[C] | funcoes=getgenv,gethui,getnilinstances,saveinstance,writefile,readfile,isfile,getcustomasset,queue_on_teleport
+01:58:56 -- [DumperBases]	saveinstance nao exportou - tentando exportador XML manual...
+01:58:56 -- [DumperBases]	copia salva em: AstralBasesExport.rbxmx (35221713 bytes, XML manual)
+01:58:56 -- [DumperBases]	sobe o AstralBasesExport.rbxmx no catbox e me manda o link novo.
+01:58:56 -- [DumperBases]	PRONTO.
+01:58:56 -- [DumperBases]	inicio - verificando arquivo local...
+01:58:56 -- [DumperBases]	carregando modelos...
+01:58:56 -- [DumperBases] encontradas 0/10 ()
+01:58:56 -- [DumperBases] duvidas: 7 (Gold, Diamond, Candy, Yin Yang, Crystal, Aquatic, Easter) | nao achei: 3 (Default, Halloween, Spider Elephant)
+01:58:56 -- [DumperBases] detalhes salvos em: bases_busca_relatorio.txt
+01:58:56 -- [DumperBases]	saveinstance:	tipo=function | src=[C] | funcoes=getgenv,gethui,getnilinstances,saveinstance,writefile,readfile,isfile,getcustomasset,queue_on_teleport
+01:58:56 -- [DumperBases]	copia salva em: AstralBasesExport.rbxmx (via AstralBasesExport.rbxmx do saveinstance)
+01:58:56 -- [DumperBases]	sobe o AstralBasesExport.rbxmx no catbox e me manda o link novo.
+01:58:56 -- [DumperBases]	PRONTO.
+01:58:56 -- [DumperBases]	inicio - verificando arquivo local...
+01:58:56 -- [DumperBases]	carregando modelos...
+01:58:56 -- [DumperBases] encontradas 0/10 ()
+01:58:56 -- [DumperBases] duvidas: 7 (Gold, Diamond, Candy, Yin Yang, Crystal, Aquatic, Easter) | nao achei: 3 (Default, Halloween, Spider Elephant)
+01:58:56 -- [DumperBases] detalhes salvos em: bases_busca_relatorio.txt
+01:58:56 -- [DumperBases]	saveinstance:	tipo=function | src=[C] | funcoes=getgenv,gethui,getnilinstances,saveinstance,writefile,readfile,isfile,getcustomasset,queue_on_teleport
+01:58:56 -- [DumperBases]	saveinstance nao exportou - tentando exportador XML manual...
+01:58:56 -- [DumperBases]	copia salva em: AstralBases2.rbxmx (35323815 bytes, XML manual)
+01:58:56 -- [DumperBases]	sobe o AstralBases2.rbxmx no catbox e me manda o link novo.
+01:58:56 -- [DumperBases]	PRONTO.
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [string "AlexScript"]:8107: attempt to call a nil value
+    Stack Begin
+    Script '[string "AlexScript"]', Line 8107 - function applySkin
+    Script '[string "AlexScript"]', Line 8357
+    Script '[string "AlexScript"]', Line 7467 - function loadSkinModels
+    Script '[string "AlexScript"]', Line 8356
+    Stack End
+01:58:56 -- [string "AlexScript"]:8107: attempt to call a nil value
+    Stack Begin
+    Script '[string "AlexScript"]', Line 8107 - function applySkin
+    Script '[string "AlexScript"]', Line 8357
+    Script '[string "AlexScript"]', Line 7467 - function loadSkinModels
+    Script '[string "AlexScript"]', Line 8356
+    Stack End
+01:58:56 -- [string "AlexScript"]:8107: attempt to call a nil value
+    Stack Begin
+    Script '[string "AlexScript"]', Line 8107 - function applySkin
+    Script '[string "AlexScript"]', Line 8357
+    Script '[string "AlexScript"]', Line 7467 - function loadSkinModels
+    Script '[string "AlexScript"]', Line 8356
+    Stack End
+01:58:56 -- [string "AlexScript"]:8107: attempt to call a nil value
+    Stack Begin
+    Script '[string "AlexScript"]', Line 8107 - function applySkin
+    Script '[string "AlexScript"]', Line 8357
+    Script '[string "AlexScript"]', Line 7467 - function loadSkinModels
+    Script '[string "AlexScript"]', Line 8356
+    Stack End
+01:58:56 -- [string "AlexScript"]:8107: attempt to call a nil value
+    Stack Begin
+    Script '[string "AlexScript"]', Line 8107 - function applySkin
+    Script '[string "AlexScript"]', Line 8357
+    Script '[string "AlexScript"]', Line 7467 - function loadSkinModels
+    Script '[string "AlexScript"]', Line 8356
+    Stack End
+01:58:56 -- [string "AlexScript"]:8107: attempt to call a nil value
+    Stack Begin
+    Script '[string "AlexScript"]', Line 8107 - function applySkin
+    Script '[string "AlexScript"]', Line 8357
+    Script '[string "AlexScript"]', Line 7467 - function loadSkinModels
+    Script '[string "AlexScript"]', Line 8356
+    Stack End
+01:58:56 -- [string "AlexScript"]:8107: attempt to call a nil value
+    Stack Begin
+    Script '[string "AlexScript"]', Line 8107 - function applySkin
+    Script '[string "AlexScript"]', Line 8357
+    Script '[string "AlexScript"]', Line 7467 - function loadSkinModels
+    Script '[string "AlexScript"]', Line 8356
+    Stack End
+01:58:56 -- [VANTA] Script descarregado com sucesso.
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- :8110: attempt to call a nil value
+    Stack Begin
+    Script '', Line 8110 - function applySkin
+    Script '', Line 8360
+    Script '', Line 7470 - function loadSkinModels
+    Script '', Line 8359
+    Stack End
+01:58:56 -- :8110: attempt to call a nil value
+    Stack Begin
+    Script '', Line 8110 - function applySkin
+    Script '', Line 8360
+    Script '', Line 7470 - function loadSkinModels
+    Script '', Line 8359
+    Stack End
+01:58:56 -- [GearsBasesDumper]	pastas de gear: 1 | gears: 118 (icone2d: 81)
+01:58:56 -- [GearsBasesDumper]	PASTA GEAR:	RS/ReplicatedStorage/Assets/Tools [Folder]
+01:58:56 -- [GearsBasesDumper]	GEAR	4764629c-ba8e-429c-8da1-23d9e80b4987	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	633bec38-6874-4f10-acc1-c6b93e11ad91	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	722e50eb-25b8-400a-9249-e8a24e68f352	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	909a4635-7c6e-49e2-8e0f-3201a047bed4	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Alien Slap	| icone2d:	rbxassetid://89070555394271	| mesh:	rbxassetid://82704778035170
+01:58:56 -- [GearsBasesDumper]	GEAR	All Seeing Sentry	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=16884681
+01:58:56 -- [GearsBasesDumper]	GEAR	AlreadyObtained	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Attack Doge	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=255485578
+01:58:56 -- [GearsBasesDumper]	GEAR	Ban Hammer	| icone2d:	rbxassetid://102903994473061	| mesh:	rbxassetid://115511429677317
+01:58:56 -- [GearsBasesDumper]	GEAR	Bat	| icone2d:	rbxassetid://86735158693802	| mesh:	rbxassetid://100236442845675
+01:58:56 -- [GearsBasesDumper]	GEAR	Bee Launcher	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset?id=162005784
+01:58:56 -- [GearsBasesDumper]	GEAR	BeeHive	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=117466170 
+01:58:56 -- [GearsBasesDumper]	GEAR	Blackhole Slap	| icone2d:	rbxassetid://78729379185611	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Bloodmoon Hammer	| icone2d:	rbxassetid://96284196754755	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Bloodmoon Slap	| icone2d:	rbxassetid://105241258528205	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Body Swap Potion	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=78673311
+01:58:56 -- [GearsBasesDumper]	GEAR	Boogie Bomb	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=65514551
+01:58:56 -- [GearsBasesDumper]	GEAR	Candy Cane	| icone2d:	rbxassetid://81083444361233	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Candy Slap	| icone2d:	rbxassetid://116411677446062	| mesh:	rbxassetid://101927208503895
+01:58:56 -- [GearsBasesDumper]	GEAR	ClaimOnceOrder	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Coil Combo	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=16606212
+01:58:56 -- [GearsBasesDumper]	GEAR	Crystal Hammer	| icone2d:	rbxassetid://111256763764083	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Crystal Slap	| icone2d:	rbxassetid://103466550496346	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	CupidsWings	| icone2d:	rbxassetid://83673098636246	| mesh:	rbxassetid://114476945072771
+01:58:56 -- [GearsBasesDumper]	GEAR	Cursed Slap	| icone2d:	rbxassetid://101392764194646	| mesh:	rbxassetid://104633407032702
+01:58:56 -- [GearsBasesDumper]	GEAR	Cyber Slap	| icone2d:	rbxassetid://130466812459508	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Dark Matter Slap	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://101927208503895
+01:58:56 -- [GearsBasesDumper]	GEAR	Delete Hammer	| icone2d:	rbxassetid://102903994473061	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Dev Slap	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Diamond Slap	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://101927208503895
+01:58:56 -- [GearsBasesDumper]	GEAR	Divine Slap	| icone2d:	rbxassetid://107787439485133	| mesh:	rbxassetid://92426139308958
+01:58:56 -- [GearsBasesDumper]	GEAR	Eclipse Hammer	| icone2d:	rbxassetid://133196448693805	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Eclipse Slap	| icone2d:	rbxassetid://134321390440611	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Emerald Slap	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://101927208503895
+01:58:56 -- [GearsBasesDumper]	GEAR	Escrow	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Festive Hammer	| icone2d:	rbxassetid://87025498541301	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	FillColor	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	FillTransparency	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Flame Slap	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://101927208503895
+01:58:56 -- [GearsBasesDumper]	GEAR	Flash Teleport	| icone2d:	rbxassetid://107958490914323	| mesh:	https://assetdelivery.roblox.com/v1/asset/?id=7430071119
+01:58:56 -- [GearsBasesDumper]	GEAR	Flying Bee	| icone2d:	rbxassetid://73337449365932	| mesh:	rbxassetid://129666759623524
+01:58:56 -- [GearsBasesDumper]	GEAR	Flying Carpet	| icone2d:	rbxassetid://85111260484310	| mesh:	http://www.roblox.com/asset/?id=223079737
+01:58:56 -- [GearsBasesDumper]	GEAR	Galaxy Slap	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://101927208503895
+01:58:56 -- [GearsBasesDumper]	GEAR	GetDisplayName	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	GetImage	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	GetOwnedCount	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	GetOwnedEntries	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	GetTotalCount	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Giant Potion	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://115571961369364
+01:58:56 -- [GearsBasesDumper]	GEAR	Glitched Slap	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://101927208503895
+01:58:56 -- [GearsBasesDumper]	GEAR	Gold Slap	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://101927208503895
+01:58:56 -- [GearsBasesDumper]	GEAR	Grant	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	GrantToData	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Grapple Hook	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=33393806
+01:58:56 -- [GearsBasesDumper]	GEAR	Gravity Coil	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=16606212
+01:58:56 -- [GearsBasesDumper]	GEAR	Grief Shield	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://113532868703069
+01:58:56 -- [GearsBasesDumper]	GEAR	Gummy Bear	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://114357364413195
+01:58:56 -- [GearsBasesDumper]	GEAR	Hacker Hammer	| icone2d:	rbxassetid://134896046673403	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Hacker Slap	| icone2d:	rbxassetid://95887447694327	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	HasClaimed	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Heart Balloon	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=146063878
+01:58:56 -- [GearsBasesDumper]	GEAR	Heatseeker	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=103967465
+01:58:56 -- [GearsBasesDumper]	GEAR	Huge Tree	| icone2d:	rbxassetid://114915257709192	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	InventoryManagedOrder	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Invisibility Cloak	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=114046169
+01:58:56 -- [GearsBasesDumper]	GEAR	Iron Slap	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://101927208503895
+01:58:56 -- [GearsBasesDumper]	GEAR	IsClaimOnce	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	IsInventoryManaged	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	IsTradable	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Laser Cape	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=114046169
+01:58:56 -- [GearsBasesDumper]	GEAR	Lava Slap	| icone2d:	rbxassetid://80560167115825	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	ListOwned	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Lollipop	| icone2d:	rbxassetid://95336128645462	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Magnet	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://999315908
+01:58:56 -- [GearsBasesDumper]	GEAR	MarkClaimed	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Medium Tree	| icone2d:	rbxassetid://117374249944925	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Medusa's Head	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=89355096
+01:58:56 -- [GearsBasesDumper]	GEAR	Megaphone	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=65513149 
+01:58:56 -- [GearsBasesDumper]	GEAR	Nuclear Slap	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://101927208503895
+01:58:56 -- [GearsBasesDumper]	GEAR	OutilineTransparency	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	OutlineColor	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	OutlineTransparency	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Overseer Mace	| icone2d:	rbxassetid://900731150	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Owns	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	OwnsInData	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Paintball Gun	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://167579502
+01:58:56 -- [GearsBasesDumper]	GEAR	Phantom Slap	| icone2d:	rbxassetid://77885435762350	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Quantum Cloner	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=72603563 
+01:58:56 -- [GearsBasesDumper]	GEAR	Radioactive Airstrike	| icone2d:	rbxasset://textures/ui/Keyboard/key_selection_9slice.png	| mesh:	http://www.roblox.com/asset/?id=88742707
+01:58:56 -- [GearsBasesDumper]	GEAR	Radioactive Slap	| icone2d:	rbxassetid://134911999156077	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Rage Table	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=111868131
+01:58:56 -- [GearsBasesDumper]	GEAR	Rainbow Hammer	| icone2d:	rbxassetid://139876541578910	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Rainbow Huge Tree	| icone2d:	rbxassetid://119257172353286	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Rainbow Medium Tree	| icone2d:	rbxassetid://83546641619026	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Rainbow Slap	| icone2d:	rbxassetid://76888105480836	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Rainbow Small Tree	| icone2d:	rbxassetid://136011850681459	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Rainbowrath Sword	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=345969872
+01:58:56 -- [GearsBasesDumper]	GEAR	ResolveOwnedRef	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Restore	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Ruby Slap	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://101927208503895
+01:58:56 -- [GearsBasesDumper]	GEAR	SantasSleigh	| icone2d:	SEM-ICONE	| mesh:	rbxassetid://127007119820088
+01:58:56 -- [GearsBasesDumper]	GEAR	SkeletonDragon	| icone2d:	rbxassetid://79549156033860	| mesh:	rbxassetid://96253011439999
+01:58:56 -- [GearsBasesDumper]	GEAR	Slap	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://101927208503895
+01:58:56 -- [GearsBasesDumper]	GEAR	Small Tree	| icone2d:	rbxassetid://70956898840223	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Speed Coil	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=16606212
+01:58:56 -- [GearsBasesDumper]	GEAR	Splatter Slap	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://79921929661261
+01:58:56 -- [GearsBasesDumper]	GEAR	Steampunk Glove	| icone2d:	rbxassetid://243184138	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Subspace Mine	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=11954776
+01:58:56 -- [GearsBasesDumper]	GEAR	Taser Gun	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=82337638
+01:58:56 -- [GearsBasesDumper]	GEAR	TradableOrder	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	Trap	| icone2d:	rbxassetid://107958490914323	| mesh:	rbxassetid://470962113
+01:58:56 -- [GearsBasesDumper]	GEAR	Waverider	| icone2d:	rbxassetid://125399512921257	| mesh:	rbxassetid://118462338271671
+01:58:56 -- [GearsBasesDumper]	GEAR	Web Slinger	| icone2d:	rbxassetid://107958490914323	| mesh:	http://www.roblox.com/asset/?id=169450033 
+01:58:56 -- [GearsBasesDumper]	GEAR	Yin Yang Slap	| icone2d:	rbxassetid://72523518394942	| mesh:	rbxassetid://108810117129867
+01:58:56 -- [GearsBasesDumper]	GEAR	b306fb82-2a58-468a-bf44-5cf2a830be52	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	bind	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	deb5c116-149b-4300-ba0c-e7e4b6777c34	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	GEAR	f174c868-6cf2-4308-8985-11a98ee931e7	| icone2d:	SEM-ICONE	| mesh:	-
+01:58:56 -- [GearsBasesDumper]	bases: 32 (icone2d: 26)
+01:58:56 -- [GearsBasesDumper]	BASE	Aquatic	| icone2d:	SEM-ICONE	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Bunny Basket	| icone2d:	rbxassetid://114643827804140	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Candy	| icone2d:	rbxassetid://84797673698685	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Christmas	| icone2d:	rbxassetid://126131926164992	| pasta3d:	Workspace/Workspace/FuseMachine/Models/Christmas
+01:58:56 -- [GearsBasesDumper]	BASE	Crystal	| icone2d:	rbxassetid://77094906331446	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Cursed	| icone2d:	rbxassetid://139160534192980	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Cyber	| icone2d:	rbxassetid://91596580591665	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Default	| icone2d:	rbxassetid://88203048118743	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Diamond	| icone2d:	rbxassetid://100875709547015	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Divine	| icone2d:	rbxassetid://117437279650650	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Easter	| icone2d:	rbxassetid://77301486301745	| pasta3d:	Workspace/Workspace/Events/Easter
+01:58:56 -- [GearsBasesDumper]	BASE	Galaxy	| icone2d:	rbxassetid://139331671405138	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Gingerbread	| icone2d:	rbxassetid://110395949945587	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Gold	| icone2d:	rbxassetid://136133057822407	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Halloween	| icone2d:	SEM-ICONE	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Headless	| icone2d:	rbxassetid://92671791716610	| pasta3d:	Workspace/Workspace/AdventCalendar/Brainrots/Headless Horseman
+01:58:56 -- [GearsBasesDumper]	BASE	John Pork	| icone2d:	SEM-ICONE	| pasta3d:	Workspace/Workspace/AdventCalendar/Brainrots/John Pork
+01:58:56 -- [GearsBasesDumper]	BASE	Lava	| icone2d:	rbxassetid://70800471498231	| pasta3d:	RS/ReplicatedStorage/Models/Events/Molten
+01:58:56 -- [GearsBasesDumper]	BASE	Leperchaun	| icone2d:	SEM-ICONE	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Lucky	| icone2d:	rbxassetid://126131926164992	| pasta3d:	Workspace/Workspace/Events/Lucky Base
+01:58:56 -- [GearsBasesDumper]	BASE	Meowl	| icone2d:	https://www.roblox.com/headshot-thumbnail/image?userId=4851551957&width=100&height=100&format=png	| pasta3d:	Workspace/Workspace/AdventCalendar/Brainrots/Meowl
+01:58:56 -- [GearsBasesDumper]	BASE	Phantom	| icone2d:	rbxassetid://133429883380355	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Radioactive	| icone2d:	rbxassetid://83673098636246	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Rainbow	| icone2d:	rbxassetid://83078714090192	| pasta3d:	Workspace/Workspace/StPatricksPot/Rainbow
+01:58:56 -- [GearsBasesDumper]	BASE	Rose	| icone2d:	rbxassetid://133572202209635	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Skibidi	| icone2d:	https://www.roblox.com/headshot-thumbnail/image?userId=4851551957&width=100&height=100&format=png	| pasta3d:	Workspace/Workspace/Events/Skibidi
+01:58:56 -- [GearsBasesDumper]	BASE	Spider Elephant	| icone2d:	SEM-ICONE	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Strawberry	| icone2d:	rbxassetid://100107772563289	| pasta3d:	Workspace/Workspace/AdventCalendar/Brainrots/Strawberry Elephant
+01:58:56 -- [GearsBasesDumper]	BASE	Summer	| icone2d:	SEM-ICONE	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Taco	| icone2d:	rbxassetid://110467104267579	| pasta3d:	Workspace/Workspace/Events/Taco Base
+01:58:56 -- [GearsBasesDumper]	BASE	Valentines	| icone2d:	rbxassetid://115924996545823	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	BASE	Yin Yang	| icone2d:	rbxassetid://112996178302302	| pasta3d:	-
+01:58:56 -- [GearsBasesDumper]	UI trade hits:	15
+01:58:56 -- [GearsBasesDumper]	TRADEUI:	BrainrotTrader/BrainrotTrader/BrainrotTrader/Frame/List/Normal/Spacer/Txt [TextLabel] texto="Brainrot Name"
+01:58:56 -- [GearsBasesDumper]	TRADEUI:	BrainrotTrader/BrainrotTrader/BrainrotTrader/Frame/List/Orcaledon/Spacer/Txt [TextLabel] texto="Brainrot Name"
+01:58:56 -- [GearsBasesDumper]	TRADEUI:	BrainrotTrader/BrainrotTrader/BrainrotTrader/Frame/List/Shake/Spacer/Txt [TextLabel] texto="Brainrot Name"
+01:58:56 -- [GearsBasesDumper]	TRADEUI:	BrainrotTrader/BrainrotTrader/BrainrotTrader/Frame/List/Toilet/Spacer/Txt [TextLabel] texto="Brainrot Name"
+01:58:56 -- [GearsBasesDumper]	TRADEUI:	BrainrotTrader/BrainrotTrader/BrainrotTrader/Frame/List/JellyMoby/Spacer/Txt [TextLabel] texto="Brainrot Name"
+01:58:56 -- [GearsBasesDumper]	TRADEUI:	BrainrotTrader/BrainrotTrader/BrainrotTrader/Frame/List/Los Admins/Spacer/Txt [TextLabel] texto="Brainrot Name"
+01:58:56 -- [GearsBasesDumper]	TRADEUI:	BrainrotTrader/BrainrotTrader/BrainrotTrader/Frame/List/RubikoKubiko/Spacer/Txt [TextLabel] texto="Brainrot Name"
+01:58:56 -- [GearsBasesDumper]	TRADEUI:	BrainrotTrader/BrainrotTrader/BrainrotTrader/Frame/List/Los Secret Combinasionas/Spacer/Txt [TextLabel] texto="Brainrot Name"
+01:58:56 -- [GearsBasesDumper]	TRADEUI:	BrainrotTrader/BrainrotTrader/BrainrotTrader/Odds/UIListLayout/Template/Header/Title [TextLabel] texto="BRAINROT 1"
+01:58:56 -- [GearsBasesDumper]	TRADEUI:	BrainrotTrader/BrainrotTrader/BrainrotTrader/Odds2/UIListLayout/Template/Header/Title [TextLabel] texto="BRAINROT 1"
+01:58:56 -- [GearsBasesDumper]	TRADEUI:	TradeLiveTrade/TradeLiveTrade/TradeLiveTrade/Header/Txts/Txt2 [TextLabel] texto="Select Brainrots to offer"
+01:58:56 -- [GearsBasesDumper]	TRADEUI:	TradeLiveTrade/TradeLiveTrade/TradeLiveTrade/Side Buttons/Brainrots/Txt [TextLabel] texto="Brainrots"
+01:58:56 -- [GearsBasesDumper]	TRADEUI:	TradeLiveTrade/TradeLiveTrade/TradeLiveTrade/Side Buttons/BaseSkins/Txt [TextLabel] texto="Base Skins"
+01:58:56 -- [GearsBasesDumper]	TRADEUI:	TradeLiveTrade/TradeLiveTrade/TradeLiveTrade/Side Buttons/Gears [ImageButton] texto=""
+01:58:56 -- [GearsBasesDumper]	TRADEUI:	TradeLiveTrade/TradeLiveTrade/TradeLiveTrade/Side Buttons/Gears/Txt [TextLabel] texto="Gears"
+01:58:56 -- [GearsBasesDumper]	relatorio:	gears_bases_trade_relatorio.txt	| dados lua:	gears_bases_trade_data.lua
+01:58:56 -- [GearsBasesDumper]	PRONTO. Me manda as linhas [GearsBasesDumper] + o gears_bases_trade_relatorio.txt
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [AutoShow] fake fechou: HUD deslizou de volta
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [AutoAdd]	launch snapshot	enabled	false	quantity	1	selectedKeys	0
+01:58:56 -- [AutoAdd]	LaunchFakeTrade returned	pcall	true	error	nil	tradeGuiPresent	true
+01:58:56 -- [AutoAdd]	consumer called	enabled	false	quantity	1
+01:58:56 -- [AutoAdd]	consumer skipped: toggle OFF
+01:58:56 -- :7535: attempt to index nil with 'Taco'
+    Stack Begin
+    Script '', Line 7535 - function applySkin
+    Script '', Line 7762
+    Script '', Line 6789 - function loadSkinModels
+    Script '', Line 7759
+    Stack End
+01:58:56 -- :7535: attempt to index nil with 'Leperchaun'
+    Stack Begin
+    Script '', Line 7535 - function applySkin
+    Script '', Line 7762
+    Script '', Line 6789 - function loadSkinModels
+    Script '', Line 7759
+    Stack End
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [AutoAdd]	launch snapshot	enabled	false	quantity	1	selectedKeys	0
+01:58:56 -- [AutoAdd]	LaunchFakeTrade returned	pcall	true	error	nil	tradeGuiPresent	true
+01:58:56 -- [AutoAdd]	consumer called	enabled	false	quantity	1
+01:58:56 -- [AutoAdd]	consumer skipped: toggle OFF
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [AutoAdd]	launch snapshot	enabled	false	quantity	1	selectedKeys	0
+01:58:56 -- [AutoAdd]	LaunchFakeTrade returned	pcall	true	error	nil	tradeGuiPresent	true
+01:58:56 -- [AutoAdd]	consumer called	enabled	false	quantity	1
+01:58:56 -- [AutoAdd]	consumer skipped: toggle OFF
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [AutoAdd]	launch snapshot	enabled	false	quantity	1	selectedKeys	0
+01:58:56 -- [AutoAdd]	LaunchFakeTrade returned	pcall	true	error	nil	tradeGuiPresent	true
+01:58:56 -- [AutoAdd]	consumer called	enabled	false	quantity	1
+01:58:56 -- [AutoAdd]	consumer skipped: toggle OFF
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [AutoAdd]	launch snapshot	enabled	false	quantity	1	selectedKeys	0
+01:58:56 -- [AutoAdd]	LaunchFakeTrade returned	pcall	true	error	nil	tradeGuiPresent	true
+01:58:56 -- [AutoAdd]	consumer called	enabled	false	quantity	1
+01:58:56 -- [AutoAdd]	consumer skipped: toggle OFF
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [AutoAdd]	launch snapshot	enabled	false	quantity	1	selectedKeys	0
+01:58:56 -- [AutoAdd]	LaunchFakeTrade returned	pcall	true	error	nil	tradeGuiPresent	true
+01:58:56 -- [AutoAdd]	consumer called	enabled	false	quantity	1
+01:58:56 -- [AutoAdd]	consumer skipped: toggle OFF
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [AutoAdd]	launch snapshot	enabled	false	quantity	1	selectedKeys	0
+01:58:56 -- [AutoAdd]	LaunchFakeTrade returned	pcall	true	error	nil	tradeGuiPresent	true
+01:58:56 -- [AutoAdd]	consumer called	enabled	false	quantity	1
+01:58:56 -- [AutoAdd]	consumer skipped: toggle OFF
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.LuckyBlocks | classe=TextLabel | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.LuckyBlocksList | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.LuckyBlocksList.Mythic Lucky Block | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.LuckyBlocksList.Brainrot God Lucky Block | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.LuckyBlocksList.Secret Lucky Block | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo1.Secret Lucky Block | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo1.Secret Lucky Block.Title | classe=TextLabel | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo2.Secret Lucky Block | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo2.Secret Lucky Block.Title | classe=TextLabel | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo3.Secret Lucky Block | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo3.Secret Lucky Block.Title | classe=TextLabel | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo3.Secret Lucky Block x3 | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo3.Secret Lucky Block x3.Title | classe=TextLabel | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo4.Secret Lucky Block x8 | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo4.Secret Lucky Block x8.Title | classe=TextLabel | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo4.Secret Lucky Block x3 | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo4.Secret Lucky Block x3.Title | classe=TextLabel | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo5.All Lucky Blocks | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo5.All Lucky Blocks.Title | classe=TextLabel | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo5.Secret Lucky Block | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo5.Secret Lucky Block.Title | classe=TextLabel | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo6.Secret Lucky Block | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo6.Secret Lucky Block.Title | classe=TextLabel | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo7.Secret Lucky Block | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo7.Secret Lucky Block.Title | classe=TextLabel | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo8.Secret Lucky Block | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ItemsListPromo8.Secret Lucky Block.Title | classe=TextLabel | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.StarLuckyBlock | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.StarLuckyBlock.Title | classe=TextLabel | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.StarLuckyBlock.ChristmasTreeIcon | classe=ImageLabel | image=rbxassetid://84361901676899
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.StarLuckyBlock.ChristmasTreeIcon | classe=ImageLabel | image=rbxassetid://84361901676899
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.ChristmasTitle | classe=TextLabel | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.SnowGlobeBase.LuckyBlock | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.KrampusBase.LuckyBlock | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.AdminBaseBundle.LuckyBlock | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.FuseMachine.FuseMachine.LuckyIcon | classe=ImageLabel | image=rbxassetid://127377060006948
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.FuseMachine.FuseMachine.FuseLuck.Outputs.LuckyIcon | classe=ImageLabel | image=rbxassetid://127377060006948
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.FuseMachine.FuseMachine.ChristmasTreeDecoration | classe=ImageLabel | image=rbxassetid://84361901676899
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Valentines | classe=Frame | image=
+01:58:56 -- [TesteIcones] PlayerGui | Players.xg7xu.PlayerGui.CrystalWheel.CrystalWheel.LuckyBlock | classe=ImageLabel | image=rbxassetid://107306739473248
+01:58:56 -- [TesteIcones] fim scan PlayerGui (40 hits)
+01:58:56 -- [TesteIcones] fim scan StarterGui (0 hits)
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Packages.Net.RF/ValentinesShopService/SearchUser | classe=RemoteFunction | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Packages.Net.RF/ValentinesShopService/OpenGift | classe=RemoteFunction | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Packages.Net.RF/ValentinesShopService/Gift | classe=RemoteFunction | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Packages.Net.RF/LuckyBlock/RequestList | classe=RemoteFunction | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Packages.Net.RE/ValentinesShopService/GiftNotify | classe=RemoteEvent | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Packages.Net.RE/EventService/Valentines/Hit | classe=RemoteEvent | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Packages.Net.RE/EventService/Skull Lucky Block/Spawn | classe=RemoteEvent | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Packages.Net.RE/EventService/Bee Lucky Block/Spawn | classe=RemoteEvent | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.ItemController.ChristmasLauncherController | classe=ModuleScript | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Valentines | classe=ModuleScript | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Valentines.AtmosphereValentines | classe=Atmosphere | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Valentines.SkyValentines | classe=Sky | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Lucky Base | classe=ModuleScript | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Skull Lucky Block | classe=ModuleScript | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Animals.AnimalsMap.Decor.Trees.TreePlot.ChristmasPineTree | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Animals.AnimalsMap.Decor.Trees.TreePlot.ChristmasPineTree | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Animals.AnimalsMap.Decor.Trees.SmallTreePlot.ChristmasPineTree | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Animals.AnimalsMap.Decor.Trees.SmallTreePlot.ChristmasPineTree | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Animals.AnimalsMap.Decor.Trees.SmallTreePlot.ChristmasPineTree | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Animals.AnimalsMap.Decor.Trees.SmallTreePlot.ChristmasPineTree | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Animals.AnimalsMap.Decor.Trees.SmallTreePlot.ChristmasPineTree | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Animals.AnimalsMap.Decor.Trees.SmallTreePlot.ChristmasPineTree | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Animals.AnimalsMap.Decor.Trees.SmallTreePlot.ChristmasPineTree | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Animals.AnimalsMap.Decor.Trees.SmallTreePlot.ChristmasPineTree | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Animals.AnimalsMap.Decor.Trees.SmallTreePlot.ChristmasPineTree | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Animals.AnimalsMap.Decor.Trees.SmallTreePlot.ChristmasPineTree | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Animals.AnimalsMap.Decor.Trees.SmallTreePlot.ChristmasPineTree | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Animals.AnimalsMap.Decor.Trees.SmallTreePlot.ChristmasPineTree | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Animals.AnimalsMap.Decor.Trees.SmallTreePlot.ChristmasPineTree | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Animals.AnimalsMap.Decor.Trees.SmallTreePlot.ChristmasPineTree | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.ValentinesShopController | classe=ModuleScript | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.LiveboardController.SurfaceGui.ScrollingFrame.GlobalTemplate.Filler.Title | classe=TextLabel | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.AssetStreamController.AssetCache.Premium Star Lucky Block | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.AssetStreamController.AssetCache.Star Lucky Block | classe=Model | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.AssetStreamController.AssetCache.Festivora.ChristmasOrchidox_29 | classe=MeshPart | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.AssetStreamController.AssetCache.Festivora.ChristmasOrchidox_29.ChristmasOrchidox_29Motor6D | classe=Motor6D | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.AssetStreamController.AssetCache.Festivora.ChristmasOrchidox_20 | classe=MeshPart | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.AssetStreamController.AssetCache.Festivora.ChristmasOrchidox_20.ChristmasOrchidox_20Motor6D | classe=Motor6D | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.AssetStreamController.AssetCache.Festivora.ChristmasOrchidox_01 | classe=MeshPart | image=
+01:58:56 -- [TesteIcones] ReplicatedStorage | ReplicatedStorage.Controllers.AssetStreamController.AssetCache.Festivora.ChristmasOrchidox_01.ChristmasOrchidox_01Motor6D | classe=Motor6D | image=
+01:58:56 -- [TesteIcones] fim scan ReplicatedStorage (40 hits)
+01:58:56 -- [TesteIcones] PRONTO - copia o output dessa busca e me manda junto com quais cards falharam.
+01:58:56 -- [TesteIcones] GUI criada - olha quais cards dao FALHA e me fala.
+01:58:56 -- [AutoAdd]	launch snapshot	enabled	false	quantity	1	selectedKeys	0
+01:58:56 -- [AutoAdd]	LaunchFakeTrade returned	pcall	true	error	nil	tradeGuiPresent	true
+01:58:56 -- [AutoAdd]	consumer called	enabled	false	quantity	1
+01:58:56 -- [AutoAdd]	consumer skipped: toggle OFF
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [AutoAdd]	launch snapshot	enabled	false	quantity	1	selectedKeys	0
+01:58:56 -- [AutoAdd]	LaunchFakeTrade returned	pcall	true	error	nil	tradeGuiPresent	true
+01:58:56 -- [AutoAdd]	consumer called	enabled	false	quantity	1
+01:58:56 -- [AutoAdd]	consumer skipped: toggle OFF
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [AutoAdd]	launch snapshot	enabled	false	quantity	1	selectedKeys	0
+01:58:56 -- [AutoAdd]	LaunchFakeTrade returned	pcall	true	error	nil	tradeGuiPresent	true
+01:58:56 -- [AutoAdd]	consumer called	enabled	false	quantity	1
+01:58:56 -- [AutoAdd]	consumer skipped: toggle OFF
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [AutoAdd]	launch snapshot	enabled	false	quantity	1	selectedKeys	0
+01:58:56 -- [AutoAdd]	LaunchFakeTrade returned	pcall	true	error	nil	tradeGuiPresent	true
+01:58:56 -- [AutoAdd]	consumer called	enabled	false	quantity	1
+01:58:56 -- [AutoAdd]	consumer skipped: toggle OFF
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [AutoAdd]	launch snapshot	enabled	false	quantity	1	selectedKeys	0
+01:58:56 -- [AutoAdd]	LaunchFakeTrade returned	pcall	true	error	nil	tradeGuiPresent	true
+01:58:56 -- [AutoAdd]	consumer called	enabled	false	quantity	1
+01:58:56 -- [AutoAdd]	consumer skipped: toggle OFF
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [AutoAdd]	launch snapshot	enabled	false	quantity	1	selectedKeys	0
+01:58:56 -- [AutoAdd]	LaunchFakeTrade returned	pcall	true	error	nil	tradeGuiPresent	true
+01:58:56 -- [AutoAdd]	consumer called	enabled	false	quantity	1
+01:58:56 -- [AutoAdd]	consumer skipped: toggle OFF
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [AutoAdd]	launch snapshot	enabled	false	quantity	1	selectedKeys	0
+01:58:56 -- [AutoAdd]	LaunchFakeTrade returned	pcall	true	error	nil	tradeGuiPresent	true
+01:58:56 -- [AutoAdd]	consumer called	enabled	false	quantity	1
+01:58:56 -- [AutoAdd]	consumer skipped: toggle OFF
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [AutoAdd]	launch snapshot	enabled	false	quantity	1	selectedKeys	0
+01:58:56 -- [AutoAdd]	LaunchFakeTrade returned	pcall	true	error	nil	tradeGuiPresent	true
+01:58:56 -- [AutoAdd]	consumer called	enabled	false	quantity	1
+01:58:56 -- [AutoAdd]	consumer skipped: toggle OFF
+01:58:56 -- [DiagAbas] abertura: SEM trade visual aberta (KV_FakeTrade nao achado)
+01:58:56 -- [DiagAbas] iniciado - abre a trade, clica em Skins Base/Equipamentos e me manda o output.
+01:58:56 -- [DiagAbas] +5s: SEM trade visual aberta (KV_FakeTrade nao achado)
+01:58:56 -- [DiagAbas] +10s: SEM trade visual aberta (KV_FakeTrade nao achado)
+01:58:56 -- [DiagAbas] +15s: SEM trade visual aberta (KV_FakeTrade nao achado)
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [DiagAbas] +20s: SEM trade visual aberta (KV_FakeTrade nao achado)
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [DiagAbas] clique pos=(1919,-28) gp=true
+01:58:56 -- [DiagAbas] clique pos=(1462,118) gp=true
+01:58:56 -- [DiagAbas] clique pos=(1564,237) gp=true
+01:58:56 -- [DiagAbas] clique pos=(1583,894) gp=true
+01:58:56 -- [AutoAdd]	launch snapshot	enabled	false	quantity	1	selectedKeys	0
+01:58:56 -- [AutoAdd]	LaunchFakeTrade returned	pcall	true	error	nil	tradeGuiPresent	true
+01:58:56 -- [AutoAdd]	consumer called	enabled	false	quantity	1
+01:58:56 -- [AutoAdd]	consumer skipped: toggle OFF
+01:58:56 -- [DiagAbas] +25s: trade encontrada, varrendo...
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade | TradeLiveTrade | classe=Frame | vis=true | pos=(384,152) tam=(1153x659) | texto=Trade | Select Brainrots to offer | X | Your Offer | Cooki and Milki | $120M/S |
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Header | Header | classe=Frame | vis=true | pos=(384,152) tam=(1153x100) | texto=Trade | Select Brainrots to offer | X
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Header.Txts | Txts | classe=Frame | vis=true | pos=(409,152) tam=(576x100) | texto=Trade | Select Brainrots to offer
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Header.Txts.Txt2 | Txt2 | classe=TextLabel | vis=true | pos=(409,214) tam=(992x30) | texto=Select Brainrots to offer
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your | Your | classe=Frame | vis=true | pos=(384,253) tam=(576x560) | texto=Your Offer | Cooki and Milki | $120M/S | 1 OF 1 | Bunny Basket | BASE | 1 OF 1 |
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame | ScrollingFrame | classe=ScrollingFrame | vis=true | pos=(396,338) tam=(555x455) | texto=Cooki and Milki | $120M/S | 1 OF 1 | Bunny Basket | BASE | 1 OF 1 | Christmas | 
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_1.Spacer | Spacer | classe=ImageButton | vis=true | pos=(398,340) tam=(162x167) | texto=Bunny Basket | BASE
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_1.Spacer.Cash | Cash | classe=TextLabel | vis=true | pos=(409,473) tam=(151x32) | texto=BASE
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_2.Spacer | Spacer | classe=ImageButton | vis=true | pos=(398,340) tam=(162x167) | texto=Christmas | BASE | BASE
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_2.Spacer.Cash | Cash | classe=TextLabel | vis=true | pos=(409,473) tam=(151x32) | texto=BASE
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_2.Spacer.KVOfferIcon2D | KVOfferIcon2D | classe=TextLabel | vis=true | pos=(424,366) tam=(110x77) | texto=BASE
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.BaseSlots | BaseSlots | classe=TextLabel | vis=true | pos=(726,275) tam=(170x39) | texto=4/27
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.BaseImage | BaseImage | classe=ImageLabel | vis=true | pos=(660,260) tam=(58x67) | texto=
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Other.BaseSlots | BaseSlots | classe=TextLabel | vis=true | pos=(1386,273) tam=(122x39) | texto=8/25
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Other.BaseImage | BaseImage | classe=ImageLabel | vis=true | pos=(1320,259) tam=(58x67) | texto=
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons | Side Buttons | classe=Frame | vis=true | pos=(101,298) tam=(267x203) | texto=Brainrots | Base Skins | Gears
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Brainrots | Brainrots | classe=ImageButton | vis=true | pos=(101,298) tam=(267x62) | texto=Brainrots
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Brainrots.Txt | Txt | classe=TextLabel | vis=true | pos=(114,307) tam=(240x43) | texto=Brainrots
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.BaseSkins | BaseSkins | classe=ImageButton | vis=true | pos=(101,375) tam=(267x62) | texto=Base Skins
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.BaseSkins.Txt | Txt | classe=TextLabel | vis=true | pos=(114,384) tam=(240x43) | texto=Base Skins
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Gears | Gears | classe=ImageButton | vis=true | pos=(101,452) tam=(267x62) | texto=Gears
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Gears.Txt | Txt | classe=TextLabel | vis=true | pos=(114,461) tam=(240x43) | texto=Gears
+01:58:56 -- [DiagAbas] +25s: total candidatos = 22
+01:58:56 -- [DiagAbas] +30s: trade encontrada, varrendo...
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade | TradeLiveTrade | classe=Frame | vis=true | pos=(384,153) tam=(1153x659) | texto=Trade | Select Brainrots to offer | X | Your Offer | Cooki and Milki | $120M/S |
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Header | Header | classe=Frame | vis=true | pos=(384,153) tam=(1153x100) | texto=Trade | Select Brainrots to offer | X
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Header.Txts | Txts | classe=Frame | vis=true | pos=(409,153) tam=(576x100) | texto=Trade | Select Brainrots to offer
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Header.Txts.Txt2 | Txt2 | classe=TextLabel | vis=true | pos=(409,214) tam=(992x30) | texto=Select Brainrots to offer
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your | Your | classe=Frame | vis=true | pos=(384,254) tam=(576x560) | texto=Your Offer | Cooki and Milki | $120M/S | 1 OF 1 | Bunny Basket | BASE | 1 OF 1 |
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame | ScrollingFrame | classe=ScrollingFrame | vis=true | pos=(396,338) tam=(555x455) | texto=Cooki and Milki | $120M/S | 1 OF 1 | Bunny Basket | BASE | 1 OF 1 | Christmas | 
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_1.Spacer | Spacer | classe=ImageButton | vis=true | pos=(398,340) tam=(162x167) | texto=Bunny Basket | BASE
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_1.Spacer.Cash | Cash | classe=TextLabel | vis=true | pos=(409,473) tam=(151x32) | texto=BASE
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_2.Spacer | Spacer | classe=ImageButton | vis=true | pos=(398,340) tam=(162x167) | texto=Christmas | BASE | BASE
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_2.Spacer.Cash | Cash | classe=TextLabel | vis=true | pos=(409,473) tam=(151x32) | texto=BASE
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_2.Spacer.KVOfferIcon2D | KVOfferIcon2D | classe=TextLabel | vis=true | pos=(424,366) tam=(110x77) | texto=BASE
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.BaseSlots | BaseSlots | classe=TextLabel | vis=true | pos=(726,275) tam=(170x39) | texto=4/27
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.BaseImage | BaseImage | classe=ImageLabel | vis=true | pos=(660,261) tam=(58x67) | texto=
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Other.BaseSlots | BaseSlots | classe=TextLabel | vis=true | pos=(1386,273) tam=(122x39) | texto=8/25
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Other.BaseImage | BaseImage | classe=ImageLabel | vis=true | pos=(1320,259) tam=(58x67) | texto=
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons | Side Buttons | classe=Frame | vis=true | pos=(101,298) tam=(267x203) | texto=Brainrots | Base Skins | Gears
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Brainrots | Brainrots | classe=ImageButton | vis=true | pos=(101,298) tam=(267x62) | texto=Brainrots
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Brainrots.Txt | Txt | classe=TextLabel | vis=true | pos=(114,308) tam=(240x43) | texto=Brainrots
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.BaseSkins | BaseSkins | classe=ImageButton | vis=true | pos=(101,375) tam=(267x62) | texto=Base Skins
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.BaseSkins.Txt | Txt | classe=TextLabel | vis=true | pos=(114,384) tam=(240x43) | texto=Base Skins
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Gears | Gears | classe=ImageButton | vis=true | pos=(101,452) tam=(267x62) | texto=Gears
+01:58:56 -- [DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Gears.Txt | Txt | classe=TextLabel | vis=true | pos=(114,461) tam=(240x43) | texto=Gears
+01:58:56 -- [DiagAbas] +30s: total candidatos = 22
+01:58:56 -- [DiagAbas] FIM - copia todas as linhas [DiagAbas] e me manda.
+01:58:56 -- [ASTRAL VISUAL] Iniciando interface...
+01:58:56 -- [AutoAdd]	debug build loaded; detailed logs start on LAUNCH
+01:58:56 -- [ASTRAL VISUAL] Interface inicializada.
+01:58:56 -- [AutoAdd]	launch snapshot	enabled	false	quantity	1	selectedKeys	0
+01:58:56 -- [KV v81] tab ligada:	Brainrots	Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Brainrots	ImageButton
+01:58:56 -- [KV v81] tab ligada:	Base	Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.BaseSkins	ImageButton
+01:58:56 -- [KV v81] tab ligada:	Gears	Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Gears	ImageButton
+01:58:56 -- [KV v82] categorias ligadas na abertura
+01:58:56 -- [AutoAdd]	LaunchFakeTrade returned	pcall	true	error	nil	tradeGuiPresent	true
+01:58:56 -- [AutoAdd]	consumer called	enabled	false	quantity	1
+01:58:56 -- [AutoAdd]	consumer skipped: toggle OFF
+01:58:56 -- [KV v82] clique categoria:	Base
+01:58:56 -- [KV v82] clique categoria:	Base
+01:58:56 -- [KV v81] clique por posicao:	Base
+01:58:56 -- [KV v81] clique por posicao:	Base
+01:58:56 -- [KV v82] clique categoria:	Gears
+01:58:56 -- [KV v82] clique categoria:	Gears
+01:58:56 -- [KV v81] clique por posicao:	Gears
+01:58:56 -- [KV v81] clique por posicao:	Gears
+01:58:56 -- [KV v82] clique categoria:	Base
+01:58:56 -- [KV v82] clique categoria:	Base
+01:58:56 -- [KV v81] clique por posicao:	Base
+01:58:56 -- [KV v81] clique por posicao:	Base
+01:58:56 -- [KV v82] clique categoria:	Brainrots
+01:58:56 -- [KV v82] clique categoria:	Brainrots
+01:58:56 -- [KV v81] clique por posicao:	Brainrots
+01:58:56 -- [KV v81] clique por posicao:	Brainrots
+01:58:56 -- [KV v82] clique categoria:	Base
+01:58:56 -- [KV v81] clique por posicao:	Base
+01:58:56 -- [KV v82] clique categoria:	Gears
+01:58:56 -- [KV v81] clique por posicao:	Gears
+01:58:56 -- [KV v82] clique categoria:	Base
+01:58:56 -- [KV v82] clique categoria:	Base
+01:58:56 -- [KV v81] clique por posicao:	Base
+01:58:56 -- [KV v81] clique por posicao:	Base
+01:58:56 -- [DumperBasesID] inicio - alvos=43
+01:58:56 -- [DumperBasesID] rodada 1 - bases com candidato: 33 | visitados=94222
+01:58:56 -- [DumperBasesID] testando IDs que carregam...
+01:58:56 -- === DUMPER IDS 2D BASES - 43 alvos ===
+01:58:56 -- BASE: Default | NAO ACHEI NADA
+01:58:56 -- BASE: Gold
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CoinsShop.CoinsShop.Content.Items.Gold Slap | classe=ImageLabel | rbxassetid://107958490914323
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CoinsShop.CoinsShop.Content.Items.Gold Slap > Buy | texto=nil | rbxassetid://83673098636246
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CoinsShop.CoinsShop.Content.Items.Gold Slap > ItemImage | texto=nil | rbxassetid://73587459668895
+01:58:56 --   [?] PlayerGui | Players.xg7xu.PlayerGui.CoinsShop.CoinsShop.Content.Items.Gold Slap > Auto | texto=nil | rbxasset://textures/ui/GuiImagePlaceholder.png
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ShovelShop.ShovelShop.Content.Items.Gold Shovel > ItemImage | texto=nil | rbxassetid://119669477837917
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Gold Gold Gold | atributo SoundId | rbxassetid://139352191060975
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Noo my Gold | atributo SoundId | rbxassetid://136036374345823
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Gold and Diamond | atributo SoundId | rbxassetid://87614593809264
+01:58:56 -- BASE: Diamond
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CoinsShop.CoinsShop.Content.Items.Diamond Slap | classe=ImageLabel | rbxassetid://107958490914323
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CoinsShop.CoinsShop.Content.Items.Diamond Slap > Buy | texto=nil | rbxassetid://83673098636246
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CoinsShop.CoinsShop.Content.Items.Diamond Slap > ItemImage | texto=nil | rbxassetid://103400414014905
+01:58:56 --   [?] PlayerGui | Players.xg7xu.PlayerGui.CoinsShop.CoinsShop.Content.Items.Diamond Slap > Auto | texto=nil | rbxasset://textures/ui/GuiImagePlaceholder.png
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ShovelShop.ShovelShop.Content.Items.Diamond Shovel > ItemImage | texto=nil | rbxassetid://133068821646256
+01:58:56 -- BASE: Rainbow
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CoinsShop.CoinsShop.Content.Items.Rainbowrath Sword | classe=ImageLabel | rbxassetid://107958490914323
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CoinsShop.CoinsShop.Content.Items.Rainbowrath Sword > Buy | texto=nil | rbxassetid://83673098636246
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CoinsShop.CoinsShop.Content.Items.Rainbowrath Sword > ItemImage | texto=nil | rbxassetid://108837517736733
+01:58:56 --   [?] PlayerGui | Players.xg7xu.PlayerGui.CoinsShop.CoinsShop.Content.Items.Rainbowrath Sword > Auto | texto=nil | rbxasset://textures/ui/GuiImagePlaceholder.png
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Rainbow > Main | texto=nil | rbxassetid://113083327432120
+01:58:56 -- BASE: Candy
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.FuseMachine.FuseMachine.Header.CandyCaneStripeTexture | classe=ImageLabel | rbxassetid://96034493880299
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Candy > Main | texto=nil | rbxassetid://100760966396301
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ValentinesShop.ValentinesShop.Sections.Send.List.Heart Lucky Block.Candy Background | classe=ImageLabel | rbxassetid://71671647298812
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.HauntedBase.HauntedBase.Main.Header.Main.CandyCornIcon | classe=ImageLabel | rbxassetid://95171315517545
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CandyCaneMerchant.CandyCaneMerchant > SnowmanDecoration | texto=nil | rbxassetid://84361901676899
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CandyCaneMerchant.CandyCaneMerchant.Products.Brainrot1.Buy.CandyCane | classe=ImageLabel | rbxassetid://81083444361233
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Noo my Candy | atributo SoundId | rbxassetid://118868297635718
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Events.Graveyard.CandyCorn | atributo SoundId | rbxassetid://118762883013684
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Events.North Pole.CandyCane | atributo SoundId | rbxassetid://137584539032483
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Events.North Pole.CandyCane2 | atributo SoundId | rbxassetid://94966873260758
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Events.Gingerbread Town.CandyCane | atributo SoundId | rbxassetid://103872176364439
+01:58:56 -- BASE: Lava
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.La Vacca Saturno Saturnita > Main | texto=nil | rbxassetid://99181785766598
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ShovelShop.ShovelShop.Content.Items.Lava Shovel > ItemImage | texto=nil | rbxassetid://83131640291261
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.La Vacca Saturno Saturnita | atributo SoundId | rbxassetid://94048288092765
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.La Vacca Jacko Linterino | atributo SoundId | rbxassetid://95770439120502
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Lavadorito Spinito | atributo SoundId | rbxassetid://73136428968990
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.La Vacca Prese Presente | atributo SoundId | rbxassetid://107080861157067
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.La Vacca Lepre Lepreino | atributo SoundId | rbxassetid://105783686077282
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Lavamanta | atributo SoundId | rbxassetid://110063827298534
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Events.Molten.LavaActivate | atributo SoundId | rbxassetid://103261774585910
+01:58:56 -- BASE: Galaxy
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CoinsShop.CoinsShop.Content.Items.Galaxy Slap | classe=ImageLabel | rbxassetid://107958490914323
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CoinsShop.CoinsShop.Content.Items.Galaxy Slap > Buy | texto=nil | rbxassetid://83673098636246
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CoinsShop.CoinsShop.Content.Items.Galaxy Slap > ItemImage | texto=nil | rbxassetid://102234955674687
+01:58:56 --   [?] PlayerGui | Players.xg7xu.PlayerGui.CoinsShop.CoinsShop.Content.Items.Galaxy Slap > Auto | texto=nil | rbxasset://textures/ui/GuiImagePlaceholder.png
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Galaxy > Main | texto=nil | rbxassetid://108195257551722
+01:58:56 -- BASE: Yin Yang
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.YinYang > Main | texto=nil | rbxassetid://92868288096441
+01:58:56 -- BASE: Radioactive
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.RodsShop.RodsShop.Content.Items.Radioactive Rod | classe=ImageLabel | rbxassetid://107958490914323
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.RodsShop.RodsShop.Content.Items.Radioactive Rod > Buy | texto=nil | rbxassetid://83673098636246
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.RodsShop.RodsShop.Content.Items.Radioactive Rod > ItemImage | texto=nil | rbxassetid://112962148127151
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Radioactive > Main | texto=nil | rbxassetid://123850924447192
+01:58:56 -- BASE: Cursed
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Cursed > Main | texto=nil | rbxassetid://109974062084045
+01:58:56 -- BASE: Divine
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Divine > Main | texto=nil | rbxassetid://95460674322683
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ShovelShop.ShovelShop.Content.Items.Divine Shovel > ItemImage | texto=nil | rbxassetid://74496112107333
+01:58:56 -- BASE: Cyber
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Cyber > Main | texto=nil | rbxassetid://74402831264971
+01:58:56 -- BASE: Phantom
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Phantom > Main | texto=nil | rbxassetid://109731054531443
+01:58:56 -- BASE: Crystal
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.PortalGui.CrystalFlipbook | classe=ImageLabel | rbxassetid://85732636726196
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Crystal > Main | texto=nil | rbxassetid://102145303736857
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CrystalWheel.CrystalWheel > Close | texto=nil | rbxassetid://78241981341317
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CrystalWheel.CrystalWheel > Tick | texto=nil | rbxassetid://72915304935510
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CrystalWheel.CrystalWheel > LuckyBlock | texto=nil | rbxassetid://107306739473248
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CrystalWheel.CrystalWheel > Background | texto=nil | rbxassetid://123413361560286
+01:58:56 -- BASE: Halloween | NAO ACHEI NADA
+01:58:56 -- BASE: Aquatic | NAO ACHEI NADA
+01:58:56 -- BASE: Christmas
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.StarLuckyBlock.ChristmasTreeIcon | classe=ImageLabel | rbxassetid://84361901676899
+01:58:56 --   [FALHA] Workspace | Workspace.ChristmasBoard.Main.ChristmasSchedule.Frost.Events.Christmas Eve Admin Abuse > Icon | texto=nil | rbxassetid://88375043733582
+01:58:56 -- BASE: Taco
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Raining Tacos > Main | texto=nil | rbxassetid://89041930759464
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Confirmation.TacoMerchantTemplate > Close | texto=nil | rbxassetid://105016554772347
+01:58:56 --   [?] PlayerGui | Players.xg7xu.PlayerGui.Confirmation.TacoMerchantTemplate > No | texto=nil | rbxasset://textures/ui/GuiImagePlaceholder.png
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.TacoMerchant.TacoMerchant > Background | texto=nil | rbxassetid://78924606525495
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Tipi Topi Taco | atributo SoundId | rbxassetid://102680631604897
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Gattito Tacoto | atributo SoundId | rbxassetid://70722750063488
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Chihuanini Taconini | atributo SoundId | rbxassetid://79804885925361
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Los Tipi Tacos | atributo SoundId | rbxassetid://106772373891470
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Capi Taco | atributo SoundId | rbxassetid://122277254069772
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Tacorita Bicicleta | atributo SoundId | rbxassetid://107210048629425
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Los Tacoritas | atributo SoundId | rbxassetid://100763733949767
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Tentacolo Tecnico | atributo SoundId | rbxassetid://96956328220480
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.La Taco Combinasion | atributo SoundId | rbxassetid://76326694479556
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Los Taco Blocks | atributo SoundId | rbxassetid://114107918729499
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Tacorillo Crocodillo | atributo SoundId | rbxassetid://72441897658623
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Tacoturbo Tacorito | atributo SoundId | rbxassetid://120793873428870
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Santa Corni | atributo SoundId | rbxassetid://96611584756280
+01:58:56 -- BASE: Valentines
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Valentines > Main | texto=nil | rbxassetid://81641382604997
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ValentinesCard.ValentinesCard > bgbtmback | texto=nil | rbxassetid://124897787096085
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ValentinesCard.ValentinesCard > bgtopseal | texto=nil | rbxassetid://84470764099925
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ValentinesCard.ValentinesCard > bgbtmfront | texto=nil | rbxassetid://116839787262186
+01:58:56 -- BASE: Lucky
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.LuckyBlocksList.Mythic Lucky Block > Background | texto=nil | rbxassetid://80459044888219
+01:58:56 --   [?] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.LuckyBlocksList.Mythic Lucky Block > Question | texto=nil | rbxasset://textures/ui/GuiImagePlaceholder.png
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.LuckyBlocksList.Mythic Lucky Block > Glow | texto=nil | rbxassetid://115924996545823
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.LuckyBlocksList.Mythic Lucky Block > Buy | texto=nil | rbxassetid://83673098636246
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.LuckyBlocksList.Mythic Lucky Block > SaleTag | texto=nil | rbxassetid://134924045480340
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.LuckyBlocksList.Brainrot God Lucky Block > Background | texto=nil | rbxassetid://101980849985824
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.LuckyBlocksList.Secret Lucky Block > Background | texto=nil | rbxassetid://123165024900089
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.StarLuckyBlock > SantaHatIcon | texto=nil | rbxassetid://84361901676899
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.SnowGlobeBase.LuckyBlock > FestiveIcon | texto=nil | rbxassetid://90024357277517
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.AdminBaseBundle.LuckyBlock > AP | texto=nil | rbxassetid://88307847775638
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.FuseMachine.FuseMachine.LuckyIcon | classe=ImageLabel | rbxassetid://127377060006948
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CrystalWheel.CrystalWheel.LuckyBlock | classe=ImageLabel | rbxassetid://107306739473248
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CrystalWheel.CrystalWheel.LuckyBlock > Block | texto=nil | rbxassetid://87318882217338
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.CrystalWheel.CrystalWheel.LuckyBlock > Glow | texto=nil | rbxassetid://108293331620398
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ValentinesShop.ValentinesShop.Sections.Send.List.Heart Lucky Block > Candy Background | texto=nil | rbxassetid://71671647298812
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ValentinesShop.ValentinesShop.Sections.Send.List.Heart Lucky Block > Hat | texto=nil | rbxassetid://117432424175830
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ValentinesShop.ValentinesShop.Sections.Send.List.Heart Lucky Block > Hat | texto=nil | rbxassetid://111119486627135
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ValentinesShop.ValentinesShop.Sections.Send.List.Rose Base.LuckyBlock > FestiveIcon | texto=nil | rbxassetid://133572202209635
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ValentinesShop.ValentinesShop.Sections.Send.List.LuckyBlocksList.Wings.LuckyBlock > Vector | texto=nil | rbxassetid://119199032365694
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.HackerWheel.HackerWheel.LuckyBlock | classe=ImageLabel | rbxassetid://108598672316011
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.HackerWheel.HackerWheel.LuckyBlock > Block | texto=nil | rbxassetid://98767761521426
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.EclipseWheel.EclipseWheel.LuckyBlock | classe=ImageLabel | rbxassetid://82654757025740
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.EclipseWheel.EclipseWheel.LuckyBlock > Block | texto=nil | rbxassetid://93709290145260
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.NewShop.Main.List.LuckyBlocksList.LuckyBlocksList.List.Brainrot God Lucky Block > Overlay | texto=nil | rbxassetid://80523829187191
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.FrostmasWheel.FrostmasWheel.LuckyBlock | classe=ImageLabel | rbxassetid://118536098438397
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Secret Lucky Block | atributo SoundId | rbxassetid://114107918729499
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Los Lucky Blocks | atributo SoundId | rbxassetid://93214023288038
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.La Lucky Grande | atributo SoundId | rbxassetid://106177999291130
+01:58:56 -- BASE: Easter
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Easter > Main | texto=nil | rbxassetid://118516289496954
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.La Easter Grande | atributo SoundId | rbxassetid://105514070914368
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Easter Easter Easter Sahur | atributo SoundId | rbxassetid://106600479181487
+01:58:56 -- BASE: Gingerbread
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Gingerbread Town > Main | texto=nil | rbxassetid://70894779883038
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ValentinesShop.ValentinesShop.Sections.Send.List.Rose Base.GingerBread | classe=ImageLabel | rbxassetid://110395949945587
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.WishToken.WishToken.Picker.Options.GingerbreadBase > Icon | texto=nil | rbxassetid://126481609231646
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.WishToken.WishToken.Picker.Options.GingerbreadBase > Check | texto=nil | rbxassetid://71822246214306
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.WishToken.WishToken.Picker.Options.GingerbreadBase > Rays | texto=nil | rbxassetid://84093439366573
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Controllers.EventController.Events.Gingerbread Town > Image | texto=nil | rbxassetid://81083444361233
+01:58:56 -- BASE: Rose
+01:58:56 --   [?] PlayerGui | Players.xg7xu.PlayerGui.ValentinesShop.ValentinesShop.Sections.Send.List.Rose Base > Buy | texto=nil | rbxasset://textures/ui/GuiImagePlaceholder.png
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ValentinesShop.ValentinesShop.Sections.Send.List.Rose Base > GingerBread | texto=nil | rbxassetid://110395949945587
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ValentinesShop.ValentinesShop.Sections.Send.List.Rose Base > GlowBase | texto=nil | rbxassetid://115924996545823
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ValentinesShop.ValentinesShop.Sections.Send.List.Rose Base > Background | texto=nil | rbxassetid://82192228015973
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ValentinesShop.ValentinesShop.Sections.Send.List.Rose Base > Icon | texto=nil | rbxassetid://110143336930475
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.WishToken.WishToken.Picker.Options.RoseBase > Check | texto=nil | rbxassetid://71822246214306
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.WishToken.WishToken.Picker.Options.RoseBase > Rays | texto=nil | rbxassetid://84093439366573
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Rosey and Teddy | atributo SoundId | rbxassetid://133315806674160
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Lovin Rose | atributo SoundId | rbxassetid://109784895177045
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Rosetti Tualetti | atributo SoundId | rbxassetid://85179581759726
+01:58:56 -- BASE: Summer
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Summer Hour > Main | texto=nil | rbxassetid://129835149959879
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.La Summer Grande | atributo SoundId | rbxassetid://79960945659033
+01:58:56 -- BASE: Bunny Basket
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.LeftBottom.LeftBottom.CurrencyBunnyCoins > ImageLabel | texto=0 | rbxassetid://104580984078313
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.WishToken.WishToken.Picker.Options.BunnyBasketBase > Icon | texto=nil | rbxassetid://114643827804140
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.WishToken.WishToken.Picker.Options.BunnyBasketBase > Check | texto=nil | rbxassetid://71822246214306
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.WishToken.WishToken.Picker.Options.BunnyBasketBase > Rays | texto=nil | rbxassetid://84093439366573
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Chocco Bunny | atributo SoundId | rbxassetid://96276544570094
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Bunnyman | atributo SoundId | rbxassetid://111155212212566
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Bunny Bunny Bunny Sahur | atributo SoundId | rbxassetid://95960294718408
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Bunny Tralala | atributo SoundId | rbxassetid://116540872425140
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Bunny and Eggy | atributo SoundId | rbxassetid://129997416663484
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Hydra Bunny | atributo SoundId | rbxassetid://113839352100601
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Boppin Bunny | atributo SoundId | rbxassetid://134729409413729
+01:58:56 -- BASE: Strawberry
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Strawberry > Main | texto=nil | rbxassetid://84731118566493
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Strawberry Elephant | atributo SoundId | rbxassetid://104341327743131
+01:58:56 -- BASE: Meowl
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Meowl > Main | texto=nil | rbxassetid://114748221761549
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Meowl | atributo SoundId | rbxassetid://100173184074904
+01:58:56 -- BASE: Skibidi
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.Skibidi > Main | texto=nil | rbxassetid://83384385019272
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Skibidi Toilet | atributo SoundId | rbxassetid://102389739416811
+01:58:56 -- BASE: Headless
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Headless Horseman | atributo SoundId | rbxassetid://100833105624375
+01:58:56 -- BASE: John Pork
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.ActiveEvents.ActiveEvents.John Pork > Main | texto=nil | rbxassetid://117176397136731
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.John Pork | atributo SoundId | rbxassetid://108653598445866
+01:58:56 -- BASE: Spider Elephant
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.AdminBaseBundle.SpiderIcon | classe=ImageLabel | rbxassetid://112621283733270
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.AdminBaseBundle.SpiderIcon > Shine | texto=nil | rbxassetid://15452013947
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.AdminBaseBundle.SpiderIconGlow | classe=ImageLabel | rbxassetid://14035694679
+01:58:56 -- BASE: Honey Bee | NAO ACHEI NADA
+01:58:56 -- BASE: Haunted | NAO ACHEI NADA
+01:58:56 -- BASE: Christmas Tree | NAO ACHEI NADA
+01:58:56 -- BASE: Santa Claus | NAO ACHEI NADA
+01:58:56 -- BASE: Pot of Gold
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.WishToken.WishToken.Picker.Options.PotOfGoldBase > Icon | texto=nil | rbxassetid://90829604470739
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.WishToken.WishToken.Picker.Options.PotOfGoldBase > Check | texto=nil | rbxassetid://71822246214306
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.WishToken.WishToken.Picker.Options.PotOfGoldBase > Rays | texto=nil | rbxassetid://84093439366573
+01:58:56 -- BASE: Red Octo | NAO ACHEI NADA
+01:58:56 -- BASE: Bee Emperor | NAO ACHEI NADA
+01:58:56 -- BASE: Reaper
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.TurkeyBase.ReaperIcon | classe=ImageLabel | rbxassetid://138509359752211
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.SnowGlobeBase.ReaperIcon | classe=ImageLabel | rbxassetid://111539348537205
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.SkullLuckyBlock.Frame.UIAspectRatioConstraint.ReaperIcon | classe=ImageLabel | rbxassetid://122584208272700
+01:58:56 -- BASE: Turkey
+01:58:56 --   [?] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.TurkeyBase > Buy | texto=nil | rbxasset://textures/ui/GuiImagePlaceholder.png
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.TurkeyBase > GlowBase | texto=nil | rbxassetid://115924996545823
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.TurkeyBase > Pattern | texto=nil | rbxassetid://74185174493466
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.TurkeyBase > ReaperIcon | texto=nil | rbxassetid://138509359752211
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.TurkeyBase > ScytheIcon | texto=nil | rbxassetid://98314381844608
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.TurkeyBase > CrossbonesIcon | texto=nil | rbxassetid://120686905905061
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.TurkeyBase > Base | texto=nil | rbxassetid://136451804214377
+01:58:56 -- BASE: Krampus
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.KrampusBase > GlowBase | texto=nil | rbxassetid://115924996545823
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.KrampusBase > Pattern | texto=nil | rbxassetid://83518867008138
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.KrampusBase > ChainedGiftIcon | texto=nil | rbxassetid://77616327668115
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.KrampusBase > Base | texto=nil | rbxassetid://77938109934533
+01:58:56 --   [?] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.KrampusBase > Buy | texto=nil | rbxasset://textures/ui/GuiImagePlaceholder.png
+01:58:56 --   [FALHA] ReplicatedStorage | ReplicatedStorage.Sounds.Animals.Krampus | atributo SoundId | rbxassetid://116883083509965
+01:58:56 --   [FALHA] Workspace | Workspace.ChristmasBoard.Main.ChristmasSchedule.Frost.Events.Krampus Market > Icon | texto=nil | rbxassetid://104651155587099
+01:58:56 -- BASE: Snow Globe
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.SnowGlobeBase > GlowBase | texto=nil | rbxassetid://115924996545823
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.SnowGlobeBase > Pattern | texto=nil | rbxassetid://79075555467389
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.SnowGlobeBase > ReaperIcon | texto=nil | rbxassetid://111539348537205
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.SnowGlobeBase > ScytheIcon | texto=nil | rbxassetid://125615094280199
+01:58:56 --   [FALHA] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.SnowGlobeBase > Base | texto=nil | rbxassetid://114347891969621
+01:58:56 --   [?] PlayerGui | Players.xg7xu.PlayerGui.Shop.Shop.Content.List.SnowGlobeBase > Buy | texto=nil | rbxasset://textures/ui/GuiImagePlaceholder.png
+01:58:56 -- BASE: Leperchaun | NAO ACHEI NADA
+01:58:56 -- RESUMO: 33/43 bases com ID 2D candidato
+01:58:56 -- visitados=94222
+01:58:56 -- [DumperBasesID] relatorio salvo em: bases_ids_relatorio.txt
+01:58:56 -- [DumperBasesID] PRONTO - me manda o relatorio (bases_ids_relatorio.txt) ou copia o output acima.
+01:59:04 -- [DumperBasesIDv2] inicio leve - alvos=43 (sem Workspace, 1 passada)
+01:59:04 -- [DumperBasesIDv2] fim PlayerGui | visitados=17321
+01:59:04 -- [DumperBasesIDv2] fim StarterGui | visitados=17660
+01:59:04 -- [DumperBasesIDv2] fim ReplicatedStorage | visitados=60837
+01:59:04 -- [DumperBasesIDv2] testando IDs...
