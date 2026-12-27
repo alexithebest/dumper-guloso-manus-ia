@@ -1,0 +1,62 @@
+documentario do que apenas pode ser trocado e vai ser adicionado no script
+
+No Roube um Brainrot (Steal a Brainrot), apenas as Bases Sazonais (Seasonal Bases) e os Gears permanentes de Eventos, Roletas (Spin Wheels) e Voo exclusivo podem ser trocados diretamente entre jogadores.
+As bases comuns/de mutação/OG e os gears da loja comum (Coins Shop) não entram no sistema de troca, pois os itens da loja de dinheiro somem ao sair do servidor e as outras bases dependem do seu Index ou de ter o Brainrot na base.
+
+1. Bases Trocáveis (Apenas Sazonais / Seasonal-Time)
+
+Desde a Update 53, apenas as bases de eventos por tempo limitado (obtidas por Index de evento ou compradas na loja durante o evento) são trocáveis.
+Obtidas via Index de Evento:
+• Halloween Base (75% do Index de Halloween)
+• Aquatic Base (90% do Index de Pesca/Aquatic)
+• Christmas Base (90% do Index de Natal)
+• Taco Base (20/22 Brainrots de Taco)
+• Valentine's Base (8/12 Brainrots de Dia dos Namorados)
+• Lucky Base (8/12 Brainrots Lucky)
+• Easter Base (10/13 Brainrots de Páscoa)
+• Summer Base (18/20 Brainrots de Verão)
+• Honey Bee Base (10/12 Brainrots de Abelha)
+• Haunted Base (Index de Halloween 2026)
+• Christmas Tree Base (25 dias no Calendário do Advento 2026)
+• Santa Claus Base (28/33 Brainrots de Natal 2026)
+Obtidas via Loja Sazonal (Robux por tempo limitado):
+• Gingerbread Base
+• Rose Base
+• Pot of Gold Base
+• Bunny Basket Base
+• Red Octo Base
+• Bee Emperor Base
+• Reaper Base
+• Turkey Base
+• Krampus Base
+• Snow Globe Base
+(Nota: Bases Clássicas [Default, Gold, Diamond, Rainbow], de Mutação [Candy, Lava, Galaxy, Yin Yang, Radioactive, Cursed, Divine, Cyber, Phantom, Crystal, Eclipse, Hacker], OG [Skibidi, John Pork, Headless Horseman, Meowl, Strawberry, Spyder] e Admin/Especiais [SpyderSammy's, Tralalero, 1/1] NÃO são trocáveis.)
+
+2. Gears Trocáveis
+
+Apenas gears permanentes que ficam salvos no seu inventário (vindos de Roletas de Mutação/Evento e Itens Limitados de Evento) circulam nas trocas. Gears comuns da loja de dinheiro (como Bat, Coil Combo, Grapple Hook ou Grief Shield) não são trocáveis.
+Gears de Roleta (Spin Wheels / Eventos):
+• Rainbow Slap e Rainbow Hammer
+• Bloodmoon Slap e Bloodmoon Hammer
+• Candy Slap e Candy Sentry
+• Lava Slap e Lava Blaster
+• Alien Slap e Blackhole Bomb
+• Yin Yang Slap e Yin Yang Lamp
+• Radioactive Slap e Radioactive Airstrike
+• Christmas Coils e Festive Hammer
+• Cursed Slap e Demon's Head
+• Divine Slap
+• Cyber Slap
+• Phantom Slap
+• Crystal Slap e Crystal Hammer
+• Eclipse Slap e Eclipse Hammer
+• Hacker Slap e Hacker Hammer
+Gears de Voo e Eventos Limitados:
+• Flying Carpet
+• Witch's Broom (Halloween)
+• Santa's Sleigh (Natal)
+• Cupid's Wings (Dia dos Namorados)
+• Waverider (Verão)
+• Flying Bee (Evento Queen Bee)
+• Skeleton Dragon (Halloween 2026)
+(Nota: Em algumas atualizações recentes, jogadores relataram que o jogo bloqueia temporariamente a troca de certas bases ou gears específicos — como vassouras/trenós ou bases recém-lançadas — para evitar duplicação de itens, além de resetar seu Index caso você troque uma base que desbloqueou completando a coleção.)
