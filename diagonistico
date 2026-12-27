@@ -1,0 +1,49 @@
+[DiagAbas] +25s: trade encontrada, varrendo...
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade | TradeLiveTrade | classe=Frame | vis=true | pos=(384,152) tam=(1153x659) | texto=Trade | Select Brainrots to offer | X | Your Offer | Cooki and Milki | $120M/S |
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Header | Header | classe=Frame | vis=true | pos=(384,152) tam=(1153x100) | texto=Trade | Select Brainrots to offer | X
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Header.Txts | Txts | classe=Frame | vis=true | pos=(409,152) tam=(576x100) | texto=Trade | Select Brainrots to offer
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Header.Txts.Txt2 | Txt2 | classe=TextLabel | vis=true | pos=(409,214) tam=(992x30) | texto=Select Brainrots to offer
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your | Your | classe=Frame | vis=true | pos=(384,253) tam=(576x560) | texto=Your Offer | Cooki and Milki | $120M/S | 1 OF 1 | Bunny Basket | BASE | 1 OF 1 |
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame | ScrollingFrame | classe=ScrollingFrame | vis=true | pos=(396,338) tam=(555x455) | texto=Cooki and Milki | $120M/S | 1 OF 1 | Bunny Basket | BASE | 1 OF 1 | Christmas | 
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_1.Spacer | Spacer | classe=ImageButton | vis=true | pos=(398,340) tam=(162x167) | texto=Bunny Basket | BASE
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_1.Spacer.Cash | Cash | classe=TextLabel | vis=true | pos=(409,473) tam=(151x32) | texto=BASE
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_2.Spacer | Spacer | classe=ImageButton | vis=true | pos=(398,340) tam=(162x167) | texto=Christmas | BASE | BASE
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_2.Spacer.Cash | Cash | classe=TextLabel | vis=true | pos=(409,473) tam=(151x32) | texto=BASE
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_2.Spacer.KVOfferIcon2D | KVOfferIcon2D | classe=TextLabel | vis=true | pos=(424,366) tam=(110x77) | texto=BASE
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.BaseSlots | BaseSlots | classe=TextLabel | vis=true | pos=(726,275) tam=(170x39) | texto=4/27
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.BaseImage | BaseImage | classe=ImageLabel | vis=true | pos=(660,260) tam=(58x67) | texto=
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Other.BaseSlots | BaseSlots | classe=TextLabel | vis=true | pos=(1386,273) tam=(122x39) | texto=8/25
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Other.BaseImage | BaseImage | classe=ImageLabel | vis=true | pos=(1320,259) tam=(58x67) | texto=
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons | Side Buttons | classe=Frame | vis=true | pos=(101,298) tam=(267x203) | texto=Brainrots | Base Skins | Gears
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Brainrots | Brainrots | classe=ImageButton | vis=true | pos=(101,298) tam=(267x62) | texto=Brainrots
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Brainrots.Txt | Txt | classe=TextLabel | vis=true | pos=(114,307) tam=(240x43) | texto=Brainrots
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.BaseSkins | BaseSkins | classe=ImageButton | vis=true | pos=(101,375) tam=(267x62) | texto=Base Skins
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.BaseSkins.Txt | Txt | classe=TextLabel | vis=true | pos=(114,384) tam=(240x43) | texto=Base Skins
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Gears | Gears | classe=ImageButton | vis=true | pos=(101,452) tam=(267x62) | texto=Gears
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Gears.Txt | Txt | classe=TextLabel | vis=true | pos=(114,461) tam=(240x43) | texto=Gears
+[DiagAbas] +25s: total candidatos = 22
+[DiagAbas] +30s: trade encontrada, varrendo...
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade | TradeLiveTrade | classe=Frame | vis=true | pos=(384,153) tam=(1153x659) | texto=Trade | Select Brainrots to offer | X | Your Offer | Cooki and Milki | $120M/S |
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Header | Header | classe=Frame | vis=true | pos=(384,153) tam=(1153x100) | texto=Trade | Select Brainrots to offer | X
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Header.Txts | Txts | classe=Frame | vis=true | pos=(409,153) tam=(576x100) | texto=Trade | Select Brainrots to offer
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Header.Txts.Txt2 | Txt2 | classe=TextLabel | vis=true | pos=(409,214) tam=(992x30) | texto=Select Brainrots to offer
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your | Your | classe=Frame | vis=true | pos=(384,254) tam=(576x560) | texto=Your Offer | Cooki and Milki | $120M/S | 1 OF 1 | Bunny Basket | BASE | 1 OF 1 |
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame | ScrollingFrame | classe=ScrollingFrame | vis=true | pos=(396,338) tam=(555x455) | texto=Cooki and Milki | $120M/S | 1 OF 1 | Bunny Basket | BASE | 1 OF 1 | Christmas | 
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_1.Spacer | Spacer | classe=ImageButton | vis=true | pos=(398,340) tam=(162x167) | texto=Bunny Basket | BASE
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_1.Spacer.Cash | Cash | classe=TextLabel | vis=true | pos=(409,473) tam=(151x32) | texto=BASE
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_2.Spacer | Spacer | classe=ImageButton | vis=true | pos=(398,340) tam=(162x167) | texto=Christmas | BASE | BASE
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_2.Spacer.Cash | Cash | classe=TextLabel | vis=true | pos=(409,473) tam=(151x32) | texto=BASE
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.ScrollingFrame.KV_TradeCat_Base_2.Spacer.KVOfferIcon2D | KVOfferIcon2D | classe=TextLabel | vis=true | pos=(424,366) tam=(110x77) | texto=BASE
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.BaseSlots | BaseSlots | classe=TextLabel | vis=true | pos=(726,275) tam=(170x39) | texto=4/27
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Your.BaseImage | BaseImage | classe=ImageLabel | vis=true | pos=(660,261) tam=(58x67) | texto=
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Other.BaseSlots | BaseSlots | classe=TextLabel | vis=true | pos=(1386,273) tam=(122x39) | texto=8/25
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Other.BaseImage | BaseImage | classe=ImageLabel | vis=true | pos=(1320,259) tam=(58x67) | texto=
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons | Side Buttons | classe=Frame | vis=true | pos=(101,298) tam=(267x203) | texto=Brainrots | Base Skins | Gears
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Brainrots | Brainrots | classe=ImageButton | vis=true | pos=(101,298) tam=(267x62) | texto=Brainrots
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Brainrots.Txt | Txt | classe=TextLabel | vis=true | pos=(114,308) tam=(240x43) | texto=Brainrots
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.BaseSkins | BaseSkins | classe=ImageButton | vis=true | pos=(101,375) tam=(267x62) | texto=Base Skins
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.BaseSkins.Txt | Txt | classe=TextLabel | vis=true | pos=(114,384) tam=(240x43) | texto=Base Skins
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Gears | Gears | classe=ImageButton | vis=true | pos=(101,452) tam=(267x62) | texto=Gears
+[DiagAbas] Players.xg7xu.PlayerGui.KV_FakeTrade.TradeLiveTrade.Side Buttons.Gears.Txt | Txt | classe=TextLabel | vis=true | pos=(114,461) tam=(240x43) | texto=Gears
+[DiagAbas] +30s: total candidatos = 22
+[DiagAbas] FIM - copia todas as linhas [DiagAbas] e me manda.
